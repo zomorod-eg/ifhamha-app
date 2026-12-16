@@ -64,6 +64,11 @@
   var PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
   var GO = '<svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>';
 
+  function embedUrl(url) {
+    var m = String(url || "").match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/);
+    return m ? "https://www.youtube.com/embed/" + m[1] + "?rel=0&modestbranding=1&playsinline=1" : "";
+  }
+
   function thumbFor(lesson) {
     if (lesson.poster) return lesson.poster;
     if (lesson.images && lesson.images.length) return lesson.images[0].src;
@@ -156,10 +161,15 @@
         "</a>"
       : "";
 
-    var videoBlock = l.video
-      ? '<div class="player"><video id="lessonVideo" src="' + esc(l.video) + '" poster="' + esc(l.poster || "") +
-        '" controls playsinline preload="metadata" controlsList="nodownload" x-webkit-airplay="allow"></video></div>'
-      : "";
+    var videoBlock = "";
+    if (l.embed) {
+      videoBlock = '<div class="player"><iframe src="' + esc(embedUrl(l.embed)) + '" title="' + esc(l.title) + '"' +
+        ' allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"' +
+        ' referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>';
+    } else if (l.video) {
+      videoBlock = '<div class="player"><video id="lessonVideo" src="' + esc(l.video) + '" poster="' + esc(l.poster || "") +
+        '" controls playsinline preload="metadata" controlsList="nodownload" x-webkit-airplay="allow"></video></div>';
+    }
 
     return (
       '<section class="screen" data-lesson="' + esc(l.id) + '">' +
@@ -174,7 +184,7 @@
           "</button>" +
         "</div>" +
         '<div class="section-head" id="galleryAnchor"><h2>صور من الدرس</h2><span>' + esc((l.images || []).length + " صور") + "</span></div>" +
-        '<div class="gallery">' + (gallery || '<p class="empty">مفيش صور لسه.</p>') + "</div>" +
+        '<div class="gallery' + ((l.images || []).length === 1 ? " single" : "") + '">' + (gallery || '<p class="empty">مفيش صور لسه.</p>') + "</div>" +
       "</section>"
     );
   }

@@ -196,6 +196,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   box-shadow:0 12px 30px rgba(0,0,0,.35);
 }
 .player video{width:100%;aspect-ratio:16/9;background:#050c16;object-fit:contain}
+.player iframe{width:100%;aspect-ratio:16/9;border:0;display:block;background:#050c16}
 
 .crumbs{margin:14px 2px 0;font-size:12px;font-weight:700;color:var(--yellow);opacity:.85}
 .lesson-title{margin:6px 2px 0;font-size:20px;font-weight:900;color:#fff;line-height:1.4}
@@ -213,6 +214,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .btn-ghost{background:rgba(255,255,255,.05);color:var(--text);border:1px solid var(--line)}
 
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.gallery.single{grid-template-columns:1fr}
+.gallery.single button{aspect-ratio:auto}
+.gallery.single img{height:auto}
 .gallery button{
   border-radius:14px;overflow:hidden;border:1px solid var(--line);
   background:#0b1524;aspect-ratio:16/10;

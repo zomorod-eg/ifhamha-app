@@ -37,17 +37,47 @@ const CONTENT = {
               description:
                 "شرح مبسّط لأصعب سؤال في منهج العلوم أولى إعدادي، خطوة بخطوة. مع الفيديو فيه ملف فيه 100 سؤال للمراجعة، وصور من الشرح تقدر ترجع لها في أي وقت.",
               video: "https://zomorod-eg.github.io/ifhamha-sah/video/paper-v1.mp4",
+              embed: "https://youtu.be/fSUpckkPXIs",
               poster: "https://zomorod-eg.github.io/ifhamha-sah/video/paper-v1-poster.jpg",
               pdf: {
                 title: "ملف الـ100 سؤال",
                 label: "تحميل ملف الـ100 سؤال (PDF)",
-                url: "https://zomorod-eg.github.io/ifhamha-sah/files/science-100-questions-g7-term1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v1/science-100-questions-g7-term1.pdf"
               },
               images: [
                 { src: "assets/lesson/frame-3.jpg", alt: "السؤال كامل زي ما جاي في الامتحان" },
                 { src: "assets/lesson/frame-25.jpg", alt: "أول خطوة في الحل" },
                 { src: "assets/lesson/frame-50.jpg", alt: "تكملة خطوات الحل" },
                 { src: "assets/lesson/frame-65.jpg", alt: "الحل النهائي" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "g8",
+      title: "تانية إعدادي",
+      subtitle: "الصف الثاني الإعدادي",
+      icon: "cap",
+      subjects: [
+        {
+          id: "english",
+          title: "إنجليزي",
+          subtitle: "اللغة الإنجليزية — الترم الأول",
+          icon: "book",
+          lessons: [
+            {
+              id: "english-g8-term1-8q",
+              title: "منهج اللغة الإنجليزية — 8 أسئلة صعبة مع الإجابات (الترم الأول)",
+              meta: "ورقة مراجعة — الترم الأول",
+              description:
+                "ورقة مراجعة إنجليزي لتانية إعدادي: 8 أسئلة اختيار من متعدد وتصحيح الخطأ، بالإجابات والشرح. اضغط على الصورة تكبّرها وتقراها.",
+              video: "",
+              poster: "",
+              pdf: null,
+              images: [
+                { src: "https://i.ibb.co/j9vZbYQW/image-29048a30.jpg", alt: "ورقة منهج اللغة الإنجليزية — 8 أسئلة صعبة مع الإجابات" }
               ]
             }
           ]
