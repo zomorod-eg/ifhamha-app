@@ -1,0 +1,58 @@
+/* =========================================================
+   افهمها صح مع كيمو — ملف المحتوى الوحيد
+   عايز تضيف صف/مادة/درس؟ عدّل هنا بس. الخطوات في README.md
+
+   أيقونة الصف/المادة: اسم من دول (cap, flask, book, atom, pen, globe)
+   أو أي إيموجي زي "🎓". لو الاسم مش معروف، بيتعرض زي ما هو.
+   ========================================================= */
+
+const CONTENT = {
+  app: {
+    name: "افهمها صح مع كيمو",
+    short: "افهمها صح",
+    tagline: "مراجعات وشرح مبسّط، درس ورا درس",
+    version: "1.0.0",
+    about:
+      "تطبيق مراجعات وشرح للطلبة: كل صف فيه مواده، وكل مادة فيها دروسها، وكل درس فيه فيديو الشرح وملف تقدر تحمّله وصور من الدرس. بيتحدّث كل فترة بملفات وفيديوهات جديدة.",
+    libraryUrl: "https://zomorod-eg.github.io/ifhamha-sah/"
+  },
+
+  grades: [
+    {
+      id: "g7",
+      title: "أولى إعدادي",
+      subtitle: "الصف الأول الإعدادي",
+      icon: "cap",
+      subjects: [
+        {
+          id: "science",
+          title: "علوم",
+          subtitle: "العلوم — الترم الأول",
+          icon: "flask",
+          lessons: [
+            {
+              id: "paper-v1",
+              title: "أصعب سؤال في المنهج",
+              meta: "شرح بالفيديو + ملف مراجعة + صور من الشرح",
+              description:
+                "شرح مبسّط لأصعب سؤال في منهج العلوم أولى إعدادي، خطوة بخطوة. مع الفيديو فيه ملف فيه 100 سؤال للمراجعة، وصور من الشرح تقدر ترجع لها في أي وقت.",
+              video: "https://zomorod-eg.github.io/ifhamha-sah/video/paper-v1.mp4",
+              poster: "https://zomorod-eg.github.io/ifhamha-sah/video/paper-v1-poster.jpg",
+              pdf: {
+                title: "ملف الـ100 سؤال",
+                label: "تحميل ملف الـ100 سؤال (PDF)",
+                url: "https://zomorod-eg.github.io/ifhamha-sah/files/science-100-questions-g7-term1.pdf"
+              },
+              images: [
+                { src: "assets/lesson/frame-3.jpg", alt: "السؤال كامل زي ما جاي في الامتحان" },
+                { src: "assets/lesson/frame-25.jpg", alt: "أول خطوة في الحل" },
+                { src: "assets/lesson/frame-50.jpg", alt: "تكملة خطوات الحل" },
+                { src: "assets/lesson/frame-65.jpg", alt: "الحل النهائي" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+};
