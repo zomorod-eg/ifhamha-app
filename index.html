@@ -2,27 +2,70 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
 <title>افهمها صح مع كيمو</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://zomorod-eg.github.io/ifhamha-sah/">
-<meta http-equiv="refresh" content="0; url=https://zomorod-eg.github.io/ifhamha-sah/">
+<meta name="description" content="مراجعات وشرح مبسّط: صفوف، مواد، ودروس فيها فيديو وملفات وصور.">
+<meta name="theme-color" content="#0F1B2D">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="افهمها صح">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.json">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<style>
-  html,body{margin:0;height:100%;background:#0f1b2d;color:#e8eef7;
-    font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;display:grid;place-items:center;text-align:center}
-  .box{padding:24px}
-  img{width:72px;height:72px;margin:0 auto 14px;display:block}
-  p{margin:0 0 14px;font-size:16px;font-weight:700}
-  a{color:#facc15;font-weight:700}
-</style>
-<script>location.replace("https://zomorod-eg.github.io/ifhamha-sah/");</script>
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="box">
-    <img src="assets/logo.svg" alt="">
-    <p>بنوديك على موقع افهمها صح…</p>
-    <a href="https://zomorod-eg.github.io/ifhamha-sah/">افتح الموقع</a>
-  </div>
+
+<div class="app">
+
+  <header class="appbar">
+    <button class="iconbtn back" id="backBtn" aria-label="رجوع" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <a class="brand" href="#/" aria-label="الرئيسية">
+      <img class="brand-logo" src="assets/logo.svg" alt="">
+      <span class="brand-text">
+        <span class="brand-title">افهمها صح</span>
+        <span class="brand-sub">مع كيمو</span>
+      </span>
+    </a>
+    <span class="appbar-fill"></span>
+  </header>
+
+  <main class="view" id="view"></main>
+
+  <nav class="tabbar" id="tabbar">
+    <a class="tab" href="#/" data-tab="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a class="tab" href="#/lessons" data-tab="lessons">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="M10.5 9.2v5.6l4.7-2.8z"/></svg>
+      <span>الدروس</span>
+    </a>
+    <a class="tab" href="#/search" data-tab="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>بحث</span>
+    </a>
+    <a class="tab" href="#/about" data-tab="about">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.6v.2"/></svg>
+      <span>عن التطبيق</span>
+    </a>
+  </nav>
+
+</div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <img id="lightboxImg" alt="">
+</div>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
