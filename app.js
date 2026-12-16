@@ -380,10 +380,17 @@
   window.addEventListener("hashchange", render);
   render();
 
-  /* ---------- service worker (offline shell) ---------- */
-  if ("serviceWorker" in navigator && location.protocol === "https:") {
-    window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js").catch(function () {});
-    });
+  /* ---------- تنظيف أي service worker قديم ----------
+     النسخ القديمة من الصفحة كانت بتسجل service worker ويخزن نسخة قديمة،
+     فده بيلغي أي تسجيل قديم ويمسح الكاشات عشان الصفحة تيجي من الشبكة على طول. */
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations().then(function (regs) {
+      regs.forEach(function (reg) { reg.unregister(); });
+    }).catch(function () {});
+  }
+  if (window.caches && caches.keys) {
+    caches.keys().then(function (keys) {
+      keys.forEach(function (k) { caches.delete(k); });
+    }).catch(function () {});
   }
 })();
