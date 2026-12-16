@@ -8,6 +8,9 @@ const SHELL = [
   "app.js",
   "content.js",
   "manifest.json",
+  "fonts/fonts.css",
+  "fonts/cairo-arabic.woff2",
+  "fonts/cairo-latin.woff2",
   "assets/logo.svg",
   "assets/poster.jpg",
   "assets/lesson/frame-3.jpg",
@@ -63,14 +66,4 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  /* خطوط جوجل: كاش مع رجوع للشبكة */
-  if (url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com") {
-    event.respondWith(
-      caches.match(req).then((cached) => cached || fetch(req).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((cache) => cache.put(req, copy));
-        return res;
-      }).catch(() => cached))
-    );
-  }
 });
