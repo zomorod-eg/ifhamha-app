@@ -221,6 +221,27 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .gallery button:active{transform:scale(.96)}
 .gallery img{width:100%;height:100%;object-fit:cover}
 
+/* ---------- download card ---------- */
+.dl-card{
+  display:flex;align-items:center;gap:12px;
+  margin-top:18px;padding:14px;
+  border-radius:var(--r);
+  background:linear-gradient(135deg,rgba(250,204,21,.16),rgba(250,204,21,.04));
+  border:1px solid rgba(250,204,21,.38);
+  transition:transform .16s ease,border-color .16s ease;
+}
+.dl-card:active{transform:scale(.975);border-color:rgba(250,204,21,.6)}
+.dl-icon{
+  width:44px;height:44px;flex:0 0 auto;border-radius:14px;
+  display:grid;place-items:center;
+  background:var(--yellow);color:#17233a;
+  box-shadow:0 6px 16px rgba(250,204,21,.28);
+}
+.dl-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.dl-text{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px;text-align:right}
+.dl-text strong{font-size:15px;font-weight:800;color:#fff}
+.dl-text small{font-size:11.5px;color:var(--muted);line-height:1.55}
+
 /* ---------- search ---------- */
 .searchbox{
   display:flex;align-items:center;gap:9px;

@@ -60,6 +60,8 @@
     return '<span class="emoji">' + esc(name) + "</span>";
   }
 
+  var DL_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M5 19.5h14"/></svg>';
+
   var CHEV = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>';
   var PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
   var GO = '<svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>';
@@ -92,6 +94,11 @@
         "</div>" +
         '<div class="section-head"><h2>الصفوف</h2><span>' + esc(grades.length === 1 ? "صف واحد" : grades.length + " صفوف") + "</span></div>" +
         '<div class="grid">' + cards + "</div>" +
+        '<a class="dl-card" href="ifhamha.apk" download="ifhamha.apk">' +
+          '<span class="dl-icon">' + DL_ICON + "</span>" +
+          '<span class="dl-text"><strong>حمّل التطبيق</strong>' +
+            "<small>للأندرويد — لو ظهرت رسالة «مصدر غير معروف» اسمح بيها</small></span>" +
+        "</a>" +
       "</section>"
     );
   }
@@ -262,6 +269,7 @@
           '<div class="kv"><b>الإصدار</b><span>' + esc(a.version) + "</span></div>" +
           '<div class="kv"><b>المحتوى</b><span>' + esc(lessonsLabel(allLessons().length)) + "</span></div>" +
           '<div class="kv"><b>المكتبة على الويب</b><span><a href="' + esc(a.libraryUrl) + '" target="_blank" rel="noopener" style="color:var(--yellow)">افتح</a></span></div>' +
+          '<div class="kv"><b>تحميل التطبيق (أندرويد)</b><span><a href="ifhamha.apk" download="ifhamha.apk" style="color:var(--yellow)">APK</a></span></div>' +
         "</div>" +
       "</section>"
     );
