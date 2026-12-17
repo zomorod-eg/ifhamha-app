@@ -212,6 +212,29 @@ const CONTENT = {
             }
           ]
         }
+,
+        {
+          id: "arabic",
+          title: "عربي",
+          subtitle: "عربي — الترم الأول",
+          icon: "pen",
+          lessons: [
+            {
+              id: "arabic-p6-term1-unit1",
+              title: "الوحدة الأولى: أطور ذاتي",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description: "أطور ذاتي — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-p6-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/arabic-p6-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
+        }
       ]
     },
     {
