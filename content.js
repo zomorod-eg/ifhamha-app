@@ -457,6 +457,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g8-term1-unit4.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g8-term1-revision",
+              title: "مراجعة نهائية",
+              meta: "مراجعة — 8 صفحات",
+              description: "مراجعة نهائية على الترم الأول — كل وحدة في صفحتين مع أمثلة محلولة سريعة.",
+              video: "",
+              poster: "assets/posters/math-g8-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-revision.pdf"
+              },
+              images: []
             }
           ]
         },
