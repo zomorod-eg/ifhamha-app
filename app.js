@@ -10,7 +10,7 @@
   var grades = CONTENT.grades;
 
   /* ترتيب ثابت: الصف، وبعده المادة، وبعده رقم الوحدة — مش بترتيب الإضافة */
-  var LEVEL_ORDER = ["أولى إعدادي", "تانية إعدادي", "ثالثة إعدادي", "أولى ثانوي", "تانية ثانوي", "ثالثة ثانوي"];
+  var LEVEL_ORDER = ["ستة ابتدائي", "خامسة ابتدائي", "رابعة ابتدائي", "أولى إعدادي", "تانية إعدادي", "ثالثة إعدادي", "أولى ثانوي", "تانية ثانوي", "ثالثة ثانوي"];
   var SUBJECT_ORDER = ["علوم", "رياضيات", "عربي", "دراسات", "دراسات اجتماعية", "إنجليزي"];
 
   function rankOf(list, value) {
@@ -25,6 +25,10 @@
     var ar = "٠١٢٣٤٥٦٧٨٩";
     return parseInt(String(m[1]).replace(/[٠-٩]/g, function (c) { return String(ar.indexOf(c)); }), 10) || 99;
   }
+
+  /* المراحل: ابتدائي / إعدادي — الصفوف بتتجمّع تحتها في الرئيسية */
+  var STAGE_ORDER = ["ابتدائي", "إعدادي", "ثانوي"];
+  function stageOf(g) { return (g && g.stage) || "إعدادي"; }
 
   grades.sort(function (a, b) { return rankOf(LEVEL_ORDER, a.title) - rankOf(LEVEL_ORDER, b.title); });
   grades.forEach(function (g) {
@@ -101,7 +105,53 @@
   }
 
   /* ---------- screens ---------- */
+  function stageGroups() {
+    var seen = {};
+    var order = STAGE_ORDER.slice();
+    grades.forEach(function (g) {
+      var st = stageOf(g);
+      if (order.indexOf(st) === -1 && !seen["_" + st]) { seen["_" + st] = 1; order.push(st); }
+    });
+    return order.map(function (st) {
+      return {
+        stage: st,
+        grades: grades.filter(function (g) { return stageOf(g) === st && countLessons(g) > 0; })
+      };
+    }).filter(function (group) { return group.grades.length > 0; });
+  }
+
+  function gradeCard(g) {
+    return (
+      '<a class="card" href="#/grade/' + esc(g.id) + '">' +
+        '<span class="tile">' + iconHTML(g.icon || "cap") + "</span>" +
+        "<h3>" + esc(g.title) + "</h3>" +
+        '<p class="sub">' + esc(g.subtitle || "") + "</p>" +
+        '<span class="count">' + esc(subjectsLabel(g.subjects.length)) + " · " + esc(lessonsLabel(countLessons(g))) + "</span>" +
+        CHEV +
+      "</a>"
+    );
+  }
+
   function homeScreen() {
+    var groups = stageGroups();
+    if (groups.length > 1) {
+      var sections = groups.map(function (group) {
+        return (
+          '<div class="section-head"><h2>' + esc(group.stage) + "</h2><span>" +
+            esc(group.grades.length === 1 ? "صف واحد" : group.grades.length + " صفوف") + "</span></div>" +
+          '<div class="grid">' + group.grades.map(gradeCard).join("") + "</div>"
+        );
+      }).join("");
+      return (
+        '<section class="screen">' +
+          '<div class="hero">' +
+            "<h1>أهلاً بيك، <em>نبدأ؟</em></h1>" +
+            "<p>اختار صفك، وبعدها المادة، وهتلاقي الدروس جاهزة.</p>" +
+          "</div>" +
+          sections +
+        "</section>"
+      );
+    }
     var cards = grades.map(function (g) {
       return (
         '<a class="card" href="#/grade/' + esc(g.id) + '">' +

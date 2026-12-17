@@ -20,6 +20,7 @@ const CONTENT = {
   grades: [
     {
       id: "g7",
+      stage: "إعدادي",
       title: "أولى إعدادي",
       subtitle: "الصف الأول الإعدادي",
       icon: "cap",
@@ -484,6 +485,7 @@ const CONTENT = {
     },
     {
       id: "g8",
+      stage: "إعدادي",
       title: "تانية إعدادي",
       subtitle: "الصف الثاني الإعدادي",
       icon: "cap",
@@ -973,6 +975,7 @@ const CONTENT = {
     },
     {
       id: "g9",
+      stage: "إعدادي",
       title: "ثالثة إعدادي",
       subtitle: "الصف الثالث الإعدادي",
       icon: "cap",
