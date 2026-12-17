@@ -265,6 +265,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/social-g7-term1-unit3.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g7-term1-unit4",
+              title: "الوحدة ٤: علاقة مصر بإفريقيا خلال العصور الوسطى",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description: "علاقة مصر بإفريقيا خلال العصور الوسطى — مذاكرة مركزة وامتحان ٥٠ درجة بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/social-g7-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g7-term1-unit4.pdf"
+              },
+              images: []
             }
           ]
         }
