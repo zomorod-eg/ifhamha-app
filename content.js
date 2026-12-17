@@ -471,6 +471,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-revision.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g8-term1-exams",
+              title: "امتحانات شاملة",
+              meta: "امتحانات — 12 صفحة",
+              description: "3 امتحانات شاملة على منهج الترم كله — 60 درجة لكل امتحان ونموذج الإجابة في صفحة لوحده.",
+              video: "",
+              poster: "assets/posters/math-g8-term1-exams.jpg",
+              pdf: {
+                title: "ملف الامتحانات",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g8-term1-exams.pdf"
+              },
+              images: []
             }
           ]
         },
