@@ -32,6 +32,20 @@ const CONTENT = {
           icon: "➗",
           lessons: [
             {
+              id: "math-p6-term1-unit6",
+              title: "الوحدة السادسة: توزيع البيانات",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "توزيع البيانات — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-p6-term1-unit6.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit6.pdf"
+              },
+              images: []
+            },
+            {
               id: "math-p6-term1-unit5",
               title: "الوحدة الخامسة: المتغيرات التابعة والمستقلة",
               meta: "مذاكرة وامتحان — 11 صفحة",
