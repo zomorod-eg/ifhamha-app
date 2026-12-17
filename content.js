@@ -110,6 +110,20 @@ const CONTENT = {
           icon: "flask",
           lessons: [
             {
+              id: "science-p6-term1-unit9",
+              title: "الفصل ٩: خصائص المحاليل",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description: "خصائص المحاليل — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
+              video: "",
+              poster: "assets/posters/science-p6-term1-unit9.jpg",
+              pdf: {
+                title: "ملف الفصل",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-unit9.pdf"
+              },
+              images: []
+            },
+            {
               id: "science-p6-term1-unit8",
               title: "الفصل ٨: السلاسل الغذائية في مصر",
               meta: "مذاكرة وامتحان — 11 صفحة",
