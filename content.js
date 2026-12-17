@@ -31,6 +31,62 @@ const CONTENT = {
           icon: "flask",
           lessons: [
             {
+              id: "science-g7-term1-unit1",
+              title: "الوحدة ١: المادة",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "تركيب الذرة، الجدول الدوري، المادة وخواصها، والروابط الكيميائية — مذاكرة مركزة وامتحان شامل.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g7-term1-unit2",
+              title: "الوحدة ٢: مجالات القوى",
+              meta: "مذاكرة وامتحان — 15 صفحة",
+              description: "القوى الكهربية والمغناطيسية والجاذبية — مذاكرة مركزة وامتحان شامل.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g7-term1-unit3",
+              title: "الوحدة ٣: الكائنات الحية — تركيبها وعملياتها",
+              meta: "مذاكرة وامتحان — 17 صفحة",
+              description: "الخلايا والحياة وعمليات الكائنات الحية — مذاكرة مركزة وامتحان شامل.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g7-term1-unit4",
+              title: "الوحدة ٤: نظام الأرض والشمس والقمر",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "الأرض والنظام الشمسي والقمر والمد والجزر — مذاكرة مركزة وامتحان شامل.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
               id: "paper-v1",
               title: "أصعب سؤال في المنهج",
               meta: "شرح بالفيديو + ملف مراجعة + صور من الشرح",
