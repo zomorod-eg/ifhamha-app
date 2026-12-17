@@ -1228,6 +1228,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit3.pdf"
               },
               images: []
+            },
+            {
+              id: "arabic-g9-term1-revision",
+              title: "مراجعة الترم الأول",
+              meta: "مراجعة وامتحان — 13 صفحة",
+              description: "ملخصات الوحدات ١–٣ والمشتقات الستة والإملاء، وبعدها امتحان تجريبي بمفتاح الإجابة.",
+              video: "",
+              poster: "assets/posters/arabic-g9-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-revision.pdf"
+              },
+              images: []
             }
           ]
         }
