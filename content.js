@@ -32,6 +32,20 @@ const CONTENT = {
           icon: "➗",
           lessons: [
             {
+              id: "math-p6-term1-unit3",
+              title: "الوحدة الثالثة: المقادير الجبرية",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "المقادير الجبرية — مذاكرة كاملة وامتحان على الوحدة بالإجابات، مع تصحيح المثال المطبوع بغلط في ص٥٢ من كتاب الوزارة.",
+              video: "",
+              poster: "assets/posters/math-p6-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
               id: "math-p6-term1-unit1",
               title: "الوحدة ١: قابلية القسمة والعوامل والمضاعفات",
               meta: "مذاكرة وامتحان — 11 صفحة",
