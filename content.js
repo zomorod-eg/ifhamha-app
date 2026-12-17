@@ -293,6 +293,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g7-term1-unit4.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g7-term1-revision",
+              title: "مراجعة نهائية + امتحان شامل",
+              meta: "مراجعة وامتحان — 11 صفحة",
+              description: "مراجعة الترم الأول كله في الدراسات: أهم التعريفات وتواريخ لازم تحفظها وجداول الوحدات الأربع، وبعدها امتحان شامل ٦٠ درجة بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/social-g7-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g7-term1-revision.pdf"
+              },
+              images: []
             }
           ]
         }
@@ -776,6 +790,48 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-revision.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g9-term1-exams-1",
+              title: "امتحان شامل ١",
+              meta: "امتحان شامل — 3 صفحات",
+              description: "امتحان شامل على منهج الترم كله — 60 درجة وساعة ونصف، 5 أسئلة ونموذج الإجابة في صفحة جديدة.",
+              video: "",
+              poster: "assets/posters/math-g9-term1-exams-1.jpg",
+              pdf: {
+                title: "ملف الامتحان",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g9-term1-exams-2",
+              title: "امتحان شامل ٢",
+              meta: "امتحان شامل — 3 صفحات",
+              description: "الامتحان الشامل الثاني — 60 درجة وساعة ونصف على منهج الترم كله، بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/math-g9-term1-exams-2.jpg",
+              pdf: {
+                title: "ملف الامتحان",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g9-term1-exams-3",
+              title: "امتحان شامل ٣",
+              meta: "امتحان شامل — 3 صفحات",
+              description: "الامتحان الشامل الثالث — 60 درجة وساعة ونصف على منهج الترم كله، بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/math-g9-term1-exams-3.jpg",
+              pdf: {
+                title: "ملف الامتحان",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/math-g9-term1-exams-3.pdf"
+              },
+              images: []
             }
           ]
         },
@@ -824,6 +880,20 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g9-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "social-g9-term1-unit4",
+              title: "الوحدة ٤: الحركة الوطنية في مواجهة الاحتلال البريطاني",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description: "الثورة العرابية وكفاح الحركة الوطنية (مصطفى كامل ومحمد فريد) ودنشواي — مذاكرة مركزة وامتحان ٦٠ درجة بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/social-g9-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g9-term1-unit4.pdf"
               },
               images: []
             }
