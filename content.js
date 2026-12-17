@@ -129,6 +129,21 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v4/math-g7-term1-unit1.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g7-term1-unit2",
+              title: "الوحدة ٢: الجبر — التعبيرات والحدود الجبرية",
+              meta: "مذاكرة وامتحان — 18 صفحة",
+              description:
+                "التعبيرات والحدود الجبرية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v7/math-g7-term1-unit2.pdf"
+              },
+              images: []
             }
           ]
         }
