@@ -756,6 +756,34 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g7-term1-exams.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g7-term1-daqahlia-with-answers",
+              title: "نماذج الدقهلية الاسترشادية — بالإجابات",
+              meta: "نماذج استرشادية — 45 صفحة",
+              description: "نماذج رياضيات أولى إعدادي الاسترشادية (الدقهلية) — الترم الأول، مع الإجابات كاملة، ومنسّقة للطباعة.",
+              video: "",
+              poster: "assets/posters/daqahlia-math-g7-term1-with-answers.jpg",
+              pdf: {
+                title: "ملف النماذج",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v40/daqahlia-math-g7-term1-with-answers.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g7-term1-daqahlia-without-answers",
+              title: "نماذج الدقهلية الاسترشادية — بدون إجابات",
+              meta: "نماذج استرشادية — 38 صفحة",
+              description: "نفس النماذج الاسترشادية (الدقهلية) لرياضيات أولى إعدادي — الترم الأول، من غير إجابات، عشان تحل وتصحّح بعدها.",
+              video: "",
+              poster: "assets/posters/daqahlia-math-g7-term1-without-answers.jpg",
+              pdf: {
+                title: "ملف النماذج",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v40/daqahlia-math-g7-term1-without-answers.pdf"
+              },
+              images: []
             }
           ]
         },
