@@ -395,7 +395,7 @@ const CONTENT = {
             {
               id: "english-p6-term1-unit2",
               title: "الوحدة ٢: طبيعتنا (Our Nature)",
-              meta: "مذاكرة وامتحان — 11 صفحة",
+              meta: "مذاكرة وامتحان — 10 صفحات",
               description: "طبيعتنا — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "assets/posters/english-p6-term1-unit2.jpg",
