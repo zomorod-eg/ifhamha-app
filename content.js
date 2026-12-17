@@ -379,6 +379,20 @@ const CONTENT = {
           icon: "book",
           lessons: [
             {
+              id: "english-p6-term1-revision",
+              title: "المراجعة النهائية والامتحان الشامل",
+              meta: "مذاكرة وامتحان — 15 صفحة",
+              description: "مراجعة نهائية على الوحدات ١–٦ + امتحان شامل بنموذج إجابة.",
+              video: "",
+              poster: "assets/posters/english-p6-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/english-p6-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
               id: "english-p6-term1-unit6",
               title: "الوحدة ٦: موفّرو المياه (The Water Savers)",
               meta: "مذاكرة وامتحان — 14 صفحة",
