@@ -389,17 +389,102 @@ const CONTENT = {
           icon: "book",
           lessons: [
             {
-              id: "english-g8-term1-8q",
-              title: "منهج اللغة الإنجليزية — 8 أسئلة صعبة مع الإجابات (الترم الأول)",
-              meta: "ورقة مراجعة — الترم الأول",
-              description:
-                "ورقة مراجعة إنجليزي لتانية إعدادي: 8 أسئلة اختيار من متعدد وتصحيح الخطأ، بالإجابات والشرح. اضغط على الصورة تكبّرها وتقراها.",
+              id: "english-g8-term1-unit1",
+              title: "الوحدة ١: Gen Alpha",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "مذاكرة كاملة من كتاب الوزارة: قراءة وكتابة وقواعد ومفردات الوحدة، بنماذج إجابة كاملة.",
               video: "",
-              poster: "assets/posters/english-g8-term1-8q.jpg",
-              pdf: null,
-              images: [
-                { src: "https://i.ibb.co/j9vZbYQW/image-29048a30.jpg", alt: "ورقة منهج اللغة الإنجليزية — 8 أسئلة صعبة مع الإجابات" }
-              ]
+              poster: "assets/posters/english-g8-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g8-term1-unit2",
+              title: "الوحدة ٢: My Digital Footprint",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "البصمة الرقمية: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g8-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g8-term1-unit3",
+              title: "الوحدة ٣: Facing Challenges",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "مواجهة التحديات: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g8-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g8-term1-unit4",
+              title: "الوحدة ٤: Art and Expression",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "الفن والتعبير: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g8-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g8-term1-unit5",
+              title: "الوحدة ٥: Around the World",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "حول العالم: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g8-term1-unit5.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit5.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g8-term1-unit6",
+              title: "الوحدة ٦: Young Innovators",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "المبتكرون الصغار: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g8-term1-unit6.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-unit6.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g8-term1-revision",
+              title: "المراجعة النهائية على الوحدات ١–٦",
+              meta: "مذاكرة كاملة — 14 صفحات",
+              description: "الوحدات الستة في مراجعة واحدة: القواعد، بنك كلمات، وامتحان كامل بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/english-g8-term1-revision.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v37/english-g8-term1-revision.pdf"
+              },
+              images: []
             }
           ]
         },
