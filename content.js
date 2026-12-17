@@ -144,6 +144,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit2.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g7-term1-unit4",
+              title: "الوحدة ٤: الإحصاء",
+              meta: "مذاكرة وامتحان — 13 صفحة",
+              description: "الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-g7-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v23/math-g7-term1-unit4.pdf"
+              },
+              images: []
             }
           ]
         }
