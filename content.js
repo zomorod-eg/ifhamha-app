@@ -379,6 +379,20 @@ const CONTENT = {
           icon: "book",
           lessons: [
             {
+              id: "english-p6-term1-unit4",
+              title: "الوحدة ٤: الموارد اللي حوالينا (Resources Around Us)",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "الموارد اللي حوالينا — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/english-p6-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/english-p6-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
               id: "english-p6-term1-unit3",
               title: "الوحدة ٣: بُناة المجتمع (Community Builders)",
               meta: "مذاكرة وامتحان — 11 صفحة",
