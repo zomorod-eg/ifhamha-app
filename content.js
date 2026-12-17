@@ -110,6 +110,20 @@ const CONTENT = {
           icon: "flask",
           lessons: [
             {
+              id: "science-p6-term1-revision",
+              title: "مراجعة شاملة",
+              meta: "مذاكرة وامتحان — 15 صفحة",
+              description: "مراجعة شاملة على الفصول العشرة + امتحان شامل بنموذج إجابة.",
+              video: "",
+              poster: "assets/posters/science-p6-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
               id: "science-p6-term1-unit10",
               title: "الفصل ١٠: المحاليل المائية والفلزات",
               meta: "مذاكرة وامتحان — 12 صفحة",
