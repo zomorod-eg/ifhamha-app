@@ -322,7 +322,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit1.pdf"
               },
               images: []
             },
@@ -337,7 +337,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit2.pdf"
               },
               images: []
             },
@@ -352,7 +352,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit3.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit3.pdf"
               },
               images: []
             }
