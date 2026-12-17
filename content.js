@@ -132,6 +132,20 @@ const CONTENT = {
           icon: "🌍",
           lessons: [
             {
+              id: "social-p6-term1-unit2",
+              title: "الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "الدولة الإسلامية من النشأة إلى العالمية — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-p6-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/social-p6-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
               id: "social-p6-term1-unit1",
               title: "الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
               meta: "مذاكرة وامتحان — 14 صفحة",
