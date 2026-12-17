@@ -183,6 +183,20 @@ const CONTENT = {
           icon: "book",
           lessons: [
             {
+              id: "english-p6-term1-unit2",
+              title: "الوحدة ٢: طبيعتنا (Our Nature)",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "طبيعتنا — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/english-p6-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/english-p6-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
               id: "english-p6-term1-unit1",
               title: "الوحدة ١: أماكن مذهلة في مصر (Amazing places in Egypt)",
               meta: "مذاكرة وامتحان — 11 صفحة",
