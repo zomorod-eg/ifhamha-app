@@ -464,6 +464,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-unit4.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g9-term1-revision",
+              title: "مراجعة نهائية وامتحانات شاملة",
+              meta: "مراجعة وامتحانات — 11 صفحة",
+              description: "خلاصة وحدات الترم الأربع في الرياضيات مع امتحانات شاملة بنماذج الإجابة.",
+              video: "",
+              poster: "assets/posters/math-g9-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-revision.pdf"
+              },
+              images: []
             }
           ]
         },
