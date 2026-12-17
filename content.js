@@ -174,6 +174,20 @@ const CONTENT = {
               images: []
             },
             {
+              id: "math-g7-term1-unit3",
+              title: "الوحدة ٣: الهندسة",
+              meta: "مذاكرة وامتحان — 35 صفحة",
+              description: "الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-g7-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g7-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
               id: "math-g7-term1-unit4",
               title: "الوحدة ٤: الإحصاء",
               meta: "مذاكرة وامتحان — 13 صفحة",
