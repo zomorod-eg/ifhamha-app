@@ -46,6 +46,28 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "science",
+          title: "علوم",
+          subtitle: "العلوم — الترم الأول",
+          icon: "flask",
+          lessons: [
+            {
+              id: "science-p6-term1-unit1",
+              title: "الفصل ١: الهواء واحتراق الأشياء",
+              meta: "مذاكرة وامتحان — 8 صفحات",
+              description: "الهواء واحتراق الأشياء — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
+              video: "",
+              poster: "assets/posters/science-p6-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الفصل",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
