@@ -67,6 +67,42 @@ const CONTENT = {
               },
               images: []
             }
+            {
+              id: "science-p6-term1-unit2",
+              title: "الفصل ٢: التنفس",
+              meta: "مذاكرة وامتحان — 8 صفحات",
+              description: "التنفس — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
+              video: "",
+              poster: "assets/posters/science-p6-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-unit2.pdf"
+              },
+              images: []
+            }
+          ]
+        },
+        {
+          id: "social",
+          title: "دراسات",
+          subtitle: "الدراسات الاجتماعية — الترم الأول",
+          icon: "🌍",
+          lessons: [
+            {
+              id: "social-p6-term1-unit1",
+              title: "الوحدة الأولى: وطننا العربي (خصائص وتحديات)",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "وطننا العربي — خصائص وتحديات: مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-p6-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/social-p6-term1-unit1.pdf"
+              },
+              images: []
+            }
           ]
         }
       ]
