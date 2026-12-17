@@ -32,6 +32,20 @@ const CONTENT = {
           icon: "➗",
           lessons: [
             {
+              id: "math-p6-term1-revision",
+              title: "المراجعة النهائية والامتحان الشامل",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "مراجعة نهائية على الوحدات ١–٧ + امتحان شامل بنموذج إجابة.",
+              video: "",
+              poster: "assets/posters/math-p6-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
               id: "math-p6-term1-unit7",
               title: "الوحدة السابعة: مقاييس النزعة المركزية والانتشار",
               meta: "مذاكرة وامتحان — 13 صفحة",
