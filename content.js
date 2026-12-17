@@ -185,7 +185,7 @@ const CONTENT = {
             {
               id: "science-g8-term1-unit1",
               title: "الوحدة ١: المادة والطاقة",
-              meta: "مذاكرة وامتحان — 19 صفحة",
+              meta: "مذاكرة وامتحان — 16 صفحة",
               description:
                 "حالات المادة والطاقة وتحولاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -193,14 +193,14 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit1.pdf"
               },
               images: []
             },
             {
               id: "science-g8-term1-unit2",
               title: "الوحدة ٢: المادة والتفاعلات الكيميائية",
-              meta: "مذاكرة وامتحان — 16 صفحة",
+              meta: "مذاكرة وامتحان — 14 صفحة",
               description:
                 "التفاعلات الكيميائية وأنواعها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -208,7 +208,45 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g8-term1-unit3",
+              title: "الوحدة ٣: تدفق الطاقة في البناء الضوئي والتنفس الخلوي",
+              meta: "مذاكرة وامتحان — 13 صفحة",
+              description:
+                "البناء الضوئي والتنفس الخلوي وتدفق الطاقة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit3.pdf"
+              },
+              images: []
+            }
+          ]
+        },
+        {
+          id: "math",
+          title: "رياضيات",
+          subtitle: "الرياضيات — الترم الأول",
+          icon: "➗",
+          lessons: [
+            {
+              id: "math-g8-term1-unit1",
+              title: "الوحدة ١: الأعداد الحقيقية",
+              meta: "مذاكرة وامتحان — 17 صفحة",
+              description:
+                "الأعداد الحقيقية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/math-g8-term1-unit1.pdf"
               },
               images: []
             }
@@ -246,7 +284,7 @@ const CONTENT = {
             {
               id: "science-g9-term1-unit1",
               title: "الوحدة ١: التفاعلات الكيميائية وآثارها البيئية",
-              meta: "مذاكرة وامتحان — 27 صفحة",
+              meta: "مذاكرة وامتحان — 20 صفحة",
               description:
                 "أنواع التفاعلات الكيميائية وآثارها البيئية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -254,14 +292,14 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v6/science-g9-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit1.pdf"
               },
               images: []
             },
             {
               id: "science-g9-term1-unit2",
               title: "الوحدة ٢: الكهربية والمغناطيسية",
-              meta: "مذاكرة وامتحان — 22 صفحة",
+              meta: "مذاكرة وامتحان — 18 صفحة",
               description:
                 "التيار الكهربي والمغناطيسية وتطبيقاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -269,7 +307,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g9-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit2.pdf"
               },
               images: []
             }
