@@ -422,6 +422,42 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/math-g9-term1-unit2.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g9-term1-unit3",
+              title: "الوحدة ٣: الهندسة",
+              meta: "مذاكرة وامتحان — 17 صفحة",
+              description: "الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v20/math-g9-term1-unit3.pdf"
+              },
+              images: []
+            }
+          ]
+        },
+        {
+          id: "social",
+          title: "دراسات اجتماعية",
+          subtitle: "الدراسات الاجتماعية — الترم الأول",
+          icon: "🌍",
+          lessons: [
+            {
+              id: "social-g9-term1-unit1",
+              title: "الوحدة ١: قارات العالم الجديد والكشوف الجغرافية",
+              meta: "مذاكرة وامتحان — 15 صفحة",
+              description: "قارات العالم الجديد والكشوف الجغرافية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v20/social-g9-term1-unit1.pdf"
+              },
+              images: []
             }
           ]
         }
