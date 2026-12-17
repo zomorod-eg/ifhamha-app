@@ -379,6 +379,20 @@ const CONTENT = {
           icon: "book",
           lessons: [
             {
+              id: "english-p6-term1-unit6",
+              title: "الوحدة ٦: موفّرو المياه (The Water Savers)",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "موفّرو المياه — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/english-p6-term1-unit6.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/english-p6-term1-unit6.pdf"
+              },
+              images: []
+            },
+            {
               id: "english-p6-term1-unit5",
               title: "الوحدة ٥: مصنوع في مصر (Made in Egypt)",
               meta: "مذاكرة وامتحان — 14 صفحة",
