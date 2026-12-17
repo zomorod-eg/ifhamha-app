@@ -605,6 +605,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g8-term1-revision.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g8-term1-exams-1",
+              title: "امتحان شامل ١",
+              meta: "امتحان شامل — 3 صفحات",
+              description: "امتحان شامل على الوحدات الأربع — 60 درجة وساعة ونصف، بنموذج الإجابة في صفحة جديدة.",
+              video: "",
+              poster: "assets/posters/social-g8-term1-exams-1.jpg",
+              pdf: {
+                title: "ملف الامتحان",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g8-term1-exams-1.pdf"
+              },
+              images: []
             }
           ]
         }
