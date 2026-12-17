@@ -48,7 +48,7 @@ const CONTENT = {
             {
               id: "math-p6-term1-unit4",
               title: "الوحدة الرابعة: المعادلات والمتباينات",
-              meta: "مذاكرة وامتحان — 10 صفحة",
+              meta: "مذاكرة وامتحان — 10 صفحات",
               description: "المعادلات والمتباينات — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "assets/posters/math-p6-term1-unit4.jpg",
@@ -154,7 +154,7 @@ const CONTENT = {
             {
               id: "science-p6-term1-unit7",
               title: "الفصل ٧: السلسلة الغذائية",
-              meta: "مذاكرة وامتحان — 10 صفحة",
+              meta: "مذاكرة وامتحان — 10 صفحات",
               description: "السلسلة الغذائية — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
               video: "",
               poster: "assets/posters/science-p6-term1-unit7.jpg",
@@ -168,7 +168,7 @@ const CONTENT = {
             {
               id: "science-p6-term1-unit6",
               title: "الفصل ٦: انتقال الماء في النبات",
-              meta: "مذاكرة وامتحان — 10 صفحة",
+              meta: "مذاكرة وامتحان — 10 صفحات",
               description: "انتقال الماء في النبات — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
               video: "",
               poster: "assets/posters/science-p6-term1-unit6.jpg",
@@ -182,7 +182,7 @@ const CONTENT = {
             {
               id: "science-p6-term1-unit5",
               title: "الفصل ٥: البناء الضوئي",
-              meta: "مذاكرة وامتحان — 9 صفحة",
+              meta: "مذاكرة وامتحان — 9 صفحات",
               description: "البناء الضوئي — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
               video: "",
               poster: "assets/posters/science-p6-term1-unit5.jpg",
@@ -749,7 +749,7 @@ const CONTENT = {
             {
               id: "arabic-g7-term1-revision",
               title: "مراجعة الترم الأول",
-              meta: "مذاكرة وامتحان — 10 صفحة",
+              meta: "مذاكرة وامتحان — 10 صفحات",
               description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "assets/posters/arabic-g7-term1-revision.jpg",
@@ -1487,7 +1487,7 @@ const CONTENT = {
             {
               id: "math-g9-term1-unit1",
               title: "الوحدة ١: القوى والمعادلات الأسية",
-              meta: "مذاكرة وامتحان — 10 صفحة",
+              meta: "مذاكرة وامتحان — 10 صفحات",
               description:
                 "القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.",
               video: "",
@@ -1531,7 +1531,7 @@ const CONTENT = {
             {
               id: "math-g9-term1-unit4",
               title: "الوحدة ٤: الإحصاء",
-              meta: "مذاكرة وامتحان — 9 صفحة",
+              meta: "مذاكرة وامتحان — 9 صفحات",
               description: "الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "assets/posters/math-g9-term1-unit4.jpg",
