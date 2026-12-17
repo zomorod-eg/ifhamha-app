@@ -178,13 +178,17 @@
         '<h1 class="lesson-title">' + esc(l.title) + "</h1>" +
         '<p class="lesson-desc">' + esc(l.description || "") + "</p>" +
         '<div class="actions">' + pdfBtn +
-          '<button type="button" class="btn btn-ghost" id="jumpGallery">' +
-            '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="8.6" cy="9.8" r="1.7"/><path d="M4 17.2l4.8-4.6 3.4 3.2 2.6-2.4L20 18"/></svg>' +
-            "صور من الدرس" +
-          "</button>" +
+          (gallery
+            ? '<button type="button" class="btn btn-ghost" id="jumpGallery">' +
+                '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="8.6" cy="9.8" r="1.7"/><path d="M4 17.2l4.8-4.6 3.4 3.2 2.6-2.4L20 18"/></svg>' +
+                "صور من الدرس" +
+              "</button>"
+            : "") +
         "</div>" +
-        '<div class="section-head" id="galleryAnchor"><h2>صور من الدرس</h2><span>' + esc((l.images || []).length + " صور") + "</span></div>" +
-        '<div class="gallery' + ((l.images || []).length === 1 ? " single" : "") + '">' + (gallery || '<p class="empty">مفيش صور لسه.</p>') + "</div>" +
+        (gallery
+          ? '<div class="section-head" id="galleryAnchor"><h2>صور من الدرس</h2><span>' + esc((l.images || []).length + " صور") + "</span></div>" +
+            '<div class="gallery' + ((l.images || []).length === 1 ? " single" : "") + '">' + gallery + "</div>"
+          : "") +
       "</section>"
     );
   }

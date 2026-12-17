@@ -83,6 +83,37 @@ const CONTENT = {
           ]
         }
       ]
+    },
+    {
+      id: "g9",
+      title: "ثالثة إعدادي",
+      subtitle: "الصف الثالث الإعدادي",
+      icon: "cap",
+      subjects: [
+        {
+          id: "science",
+          title: "علوم",
+          subtitle: "العلوم — الترم الأول",
+          icon: "flask",
+          lessons: [
+            {
+              id: "science-100-mcq-g9-term1",
+              title: "١٠٠ سؤال — الترم الأول",
+              meta: "100 سؤال اختيار من متعدد + مفتاح الإجابات",
+              description:
+                "100 سؤال اختيار من متعدد على منهج العلوم لتالتة إعدادي، الترم الأول، وكل سؤال له أربع اختيارات وإجابة واحدة صح. مفتاح الإجابات في آخر الملف.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الـ100 سؤال",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v2/science-100-mcq-g9-term1.pdf"
+              },
+              images: []
+            }
+          ]
+        }
+      ]
     }
   ]
 };
