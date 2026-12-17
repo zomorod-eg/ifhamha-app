@@ -200,7 +200,7 @@ const CONTENT = {
             {
               id: "science-g8-term1-unit2",
               title: "الوحدة ٢: المادة والتفاعلات الكيميائية",
-              meta: "مذاكرة وامتحان — 14 صفحة",
+              meta: "مذاكرة وامتحان — 16 صفحة",
               description:
                 "التفاعلات الكيميائية وأنواعها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -208,7 +208,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g8-term1-unit2.pdf"
               },
               images: []
             },
@@ -314,7 +314,7 @@ const CONTENT = {
             {
               id: "science-g9-term1-unit1",
               title: "الوحدة ١: التفاعلات الكيميائية وآثارها البيئية",
-              meta: "مذاكرة وامتحان — 20 صفحة",
+              meta: "مذاكرة وامتحان — 16 صفحة",
               description:
                 "أنواع التفاعلات الكيميائية وآثارها البيئية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -322,14 +322,14 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit1.pdf"
               },
               images: []
             },
             {
               id: "science-g9-term1-unit2",
               title: "الوحدة ٢: الكهربية والمغناطيسية",
-              meta: "مذاكرة وامتحان — 18 صفحة",
+              meta: "مذاكرة وامتحان — 14 صفحة",
               description:
                 "التيار الكهربي والمغناطيسية وتطبيقاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -337,7 +337,22 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g9-term1-unit3",
+              title: "الوحدة ٣: تنوع الصفات في الكائنات",
+              meta: "مذاكرة وامتحان — 13 صفحة",
+              description:
+                "الوراثة وتنوع الصفات في الكائنات — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v14/science-g9-term1-unit3.pdf"
               },
               images: []
             }
