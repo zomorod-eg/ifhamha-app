@@ -308,31 +308,46 @@ const CONTENT = {
           lessons: [
             {
               id: "math-g8-term1-unit1",
-              title: "الوحدة ١: الأعداد الحقيقية",
-              meta: "مذاكرة وامتحان — 17 صفحة",
+              title: "الوحدة ١: الأعداد والعمليات عليها",
+              meta: "مذاكرة وامتحان — 14 صفحة",
               description:
-                "الأعداد الحقيقية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+                "الأعداد والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "assets/posters/math-g8-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/math-g8-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit1.pdf"
               },
               images: []
             },
             {
               id: "math-g8-term1-unit2",
-              title: "الوحدة ٢: الجبر — التحليل",
-              meta: "مذاكرة وامتحان — 16 صفحة",
+              title: "الوحدة ٢: الجبر والتحليل",
+              meta: "مذاكرة وامتحان — 14 صفحة",
               description:
-                "التحليل بإخراج العامل المشترك الأكبر وتحليل المقدار الثلاثي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+                "الجبر والتحليل — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "assets/posters/math-g8-term1-unit2.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g8-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g8-term1-unit3",
+              title: "الوحدة ٣: الهندسة",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description:
+                "الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-g8-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit3.pdf"
               },
               images: []
             }
