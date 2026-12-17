@@ -1088,6 +1088,20 @@ const CONTENT = {
               images: []
             },
             {
+              id: "english-g9-term1-unit6",
+              title: "الوحدة ٦: ليه بنحب القصص (Why Do We Like Stories)",
+              meta: "مذاكرة كاملة — 11 صفحة",
+              description: "القصص والحكايات: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g9-term1-unit6.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit6.pdf"
+              },
+              images: []
+            },
+            {
               id: "english-g9-term1-revision",
               title: "المراجعة النهائية على الوحدات ١–٤ (Final Revision)",
               meta: "مراجعة وامتحان — 11 صفحة",
