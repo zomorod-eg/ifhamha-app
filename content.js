@@ -189,6 +189,21 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v2/science-100-mcq-g9-term1.pdf"
               },
               images: []
+            },
+            {
+              id: "science-g9-term1-unit1",
+              title: "الوحدة ١: التفاعلات الكيميائية وآثارها البيئية",
+              meta: "مذاكرة وامتحان — 27 صفحة",
+              description:
+                "أنواع التفاعلات الكيميائية وآثارها البيئية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v6/science-g9-term1-unit1.pdf"
+              },
+              images: []
             }
           ]
         },
