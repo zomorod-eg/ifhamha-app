@@ -68,6 +68,20 @@ const CONTENT = {
           icon: "flask",
           lessons: [
             {
+              id: "science-p6-term1-unit3",
+              title: "الفصل ٣: الهضم",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "الهضم — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
+              video: "",
+              poster: "assets/posters/science-p6-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الفصل",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
               id: "science-p6-term1-unit1",
               title: "الفصل ١: الهواء واحتراق الأشياء",
               meta: "مذاكرة وامتحان — 8 صفحات",
