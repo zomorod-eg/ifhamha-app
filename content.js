@@ -106,6 +106,34 @@ const CONTENT = {
                 { src: "assets/lesson/frame-50.jpg", alt: "تكملة خطوات الحل" },
                 { src: "assets/lesson/frame-65.jpg", alt: "الحل النهائي" }
               ]
+            },
+            {
+              id: "science-g7-term1-revision",
+              title: "مراجعة نهائية",
+              meta: "مراجعة — 8 صفحات",
+              description: "مراجعة نهائية على الترم الأول — خلاصة الوحدات وجداول الفروق والمقارنات.",
+              video: "",
+              poster: "assets/posters/science-g7-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/science-g7-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g7-term1-exams",
+              title: "امتحانات شاملة",
+              meta: "امتحانات — 17 صفحة",
+              description: "3 امتحانات شاملة على منهج الترم كله — 60 درجة لكل امتحان بنماذج الإجابة.",
+              video: "",
+              poster: "assets/posters/science-g7-term1-exams.jpg",
+              pdf: {
+                title: "ملف الامتحانات",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/science-g7-term1-exams.pdf"
+              },
+              images: []
             }
           ]
         },
@@ -118,15 +146,15 @@ const CONTENT = {
             {
               id: "math-g7-term1-unit1",
               title: "الوحدة ١: الأعداد والعمليات عليها — التناسب",
-              meta: "مذاكرة وامتحان — 22 صفحة",
+              meta: "مذاكرة وامتحان — 20 صفحة",
               description:
-                "النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+                "الأعداد والعمليات عليها والتناسب — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "assets/posters/math-g7-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g7-term1-unit1.pdf"
               },
               images: []
             },
@@ -193,6 +221,20 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v27/social-g7-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "social-g7-term1-unit2",
+              title: "الوحدة ٢: الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا",
+              meta: "مذاكرة وامتحان — 15 صفحة",
+              description: "الحضارة المصرية القديمة وعلاقتها بحضارات إفريقيا — ٣ دروس وامتحان ٥٠ درجة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-g7-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/social-g7-term1-unit2.pdf"
               },
               images: []
             }
@@ -371,6 +413,42 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v26/math-g8-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g8-term1-unit4",
+              title: "الوحدة ٤: الإحصاء",
+              meta: "مذاكرة وامتحان — 18 صفحة",
+              description: "الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-g8-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/math-g8-term1-unit4.pdf"
+              },
+              images: []
+            }
+          ]
+        },
+        {
+          id: "social",
+          title: "دراسات اجتماعية",
+          subtitle: "الدراسات الاجتماعية — الترم الأول",
+          icon: "🌍",
+          lessons: [
+            {
+              id: "social-g8-term1-unit1",
+              title: "الوحدة ١: الملاحم الطبيعية لقارتي آسيا وأوروبا",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description: "الملاحم الطبيعية لقارتي آسيا وأوروبا — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-g8-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/social-g8-term1-unit1.pdf"
               },
               images: []
             }
