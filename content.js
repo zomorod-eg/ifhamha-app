@@ -241,6 +241,34 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit4.pdf"
               },
               images: []
+            },
+            {
+              id: "science-g8-term1-revision",
+              title: "مراجعة نهائية",
+              meta: "مراجعة — 10 صفحات",
+              description: "خلاصة وحدات الترم الأربع في العلوم مع جداول الفروق — مراجعة نهائية على الترم الأول.",
+              video: "",
+              poster: "assets/posters/science-g8-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v22/science-g8-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g8-term1-exams",
+              title: "امتحانات شاملة",
+              meta: "امتحانات — 16 صفحة",
+              description: "3 امتحانات شاملة على منهج الترم كله بنماذج الإجابة.",
+              video: "",
+              poster: "assets/posters/science-g8-term1-exams.jpg",
+              pdf: {
+                title: "ملف الامتحانات",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v22/science-g8-term1-exams.pdf"
+              },
+              images: []
             }
           ]
         },
