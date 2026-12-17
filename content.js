@@ -910,6 +910,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g9-term1-unit4.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g9-term1-revision",
+              title: "المراجعة النهائية على الترم كله",
+              meta: "مراجعة وامتحانات — 16 صفحة",
+              description: "الوحدات الأربع كلها: التعريفات والأرقام والتواريخ والفروق وأهم نقاط الامتحان، وبعدها ٣ امتحانات شاملة بنماذج الإجابة.",
+              video: "",
+              poster: "assets/posters/social-g9-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v31/social-g9-term1-revision.pdf"
+              },
+              images: []
             }
           ]
         }
