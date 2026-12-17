@@ -1116,6 +1116,28 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "arabic",
+          title: "عربي",
+          subtitle: "اللغة العربية — الترم الأول",
+          icon: "pen",
+          lessons: [
+            {
+              id: "arabic-g9-term1-unit1",
+              title: "الوحدة ١: قيم تحمي شبابنا",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description: "اسم الفاعل واسم المفعول والألف اللينة والنصوص — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g9-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     }
