@@ -563,6 +563,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g8-term1-unit3.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g8-term1-unit4",
+              title: "الوحدة ٤: الحضارات القديمة في قارة أوروبا — اليونان وروما",
+              meta: "مذاكرة وامتحان — 21 صفحة",
+              description: "الحضارات القديمة في قارة أوروبا (اليونان وروما) — مذاكرة مركزة وامتحان ٥٠ درجة بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/social-g8-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g8-term1-unit4.pdf"
+              },
+              images: []
             }
           ]
         }
@@ -796,6 +810,20 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v24/social-g9-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "social-g9-term1-unit3",
+              title: "الوحدة ٣: النظم البيئية في قارات العالم الجديد",
+              meta: "مذاكرة وامتحان — 15 صفحة",
+              description: "النظم البيئية في قارات العالم الجديد — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-g9-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g9-term1-unit3.pdf"
               },
               images: []
             }
