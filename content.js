@@ -388,6 +388,20 @@ const CONTENT = {
           icon: "pen",
           lessons: [
             {
+              id: "arabic-p6-term1-revision",
+              title: "مراجعة نهائية",
+              meta: "مذاكرة وامتحان — 9 صفحة",
+              description: "ملخصات ٩ نصوص و٣ قصائد والقصة والمسرحية والقواعد المجمّعة + امتحان شامل ٣٥ سؤال بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-p6-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/arabic-p6-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
               id: "arabic-p6-term1-unit3",
               title: "الوحدة الثالثة: العلم والخيال والمستقبل",
               meta: "مذاكرة وامتحان — 14 صفحة",
