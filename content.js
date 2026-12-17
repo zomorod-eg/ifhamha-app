@@ -45,6 +45,20 @@ const CONTENT = {
               },
               images: []
             }
+            {
+              id: "math-p6-term1-unit2",
+              title: "الوحدة الثانية: الأعداد النسبية",
+              meta: "مذاكرة وامتحان — 13 صفحة",
+              description: "الأعداد النسبية — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-p6-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit2.pdf"
+              },
+              images: []
+            }
           ]
         },
         {
