@@ -19,6 +19,37 @@ const CONTENT = {
 
   grades: [
     {
+      id: "p6",
+      stage: "ابتدائي",
+      title: "ستة ابتدائي",
+      subtitle: "الصف السادس الابتدائي",
+      icon: "cap",
+      subjects: [
+        {
+          id: "math",
+          title: "رياضيات",
+          subtitle: "الرياضيات — الترم الأول",
+          icon: "➗",
+          lessons: [
+            {
+              id: "math-p6-term1-unit1",
+              title: "الوحدة ١: قابلية القسمة والعوامل والمضاعفات",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "قابلية القسمة والعوامل والمضاعفات — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-p6-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
+        }
+      ]
+    },
+    {
       id: "g7",
       stage: "إعدادي",
       title: "أولى إعدادي",
