@@ -1074,6 +1074,20 @@ const CONTENT = {
               images: []
             },
             {
+              id: "english-g9-term1-unit5",
+              title: "الوحدة ٥: التفكير التصميمي (Design Thinking)",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "التفكير التصميمي: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g9-term1-unit5.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit5.pdf"
+              },
+              images: []
+            },
+            {
               id: "english-g9-term1-revision",
               title: "المراجعة النهائية على الوحدات ١–٤ (Final Revision)",
               meta: "مراجعة وامتحان — 11 صفحة",
