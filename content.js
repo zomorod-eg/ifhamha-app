@@ -160,6 +160,20 @@ const CONTENT = {
           icon: "🌍",
           lessons: [
             {
+              id: "social-p6-term1-unit3",
+              title: "الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description: "وطننا العربي والتنمية الاقتصادية — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-p6-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/social-p6-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
               id: "social-p6-term1-unit2",
               title: "الوحدة الثانية: الدولة الإسلامية من النشأة إلى العالمية",
               meta: "مذاكرة وامتحان — 14 صفحة",
