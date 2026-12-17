@@ -214,6 +214,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v25/math-g7-term1-revision.pdf"
               },
               images: []
+            },
+            {
+              id: "math-g7-term1-exams",
+              title: "امتحانات شاملة",
+              meta: "امتحانات — 21 صفحة",
+              description: "3 امتحانات شاملة على الوحدات الأربعة — 60 درجة لكل امتحان ونموذج الإجابة في صفحة جديدة.",
+              video: "",
+              poster: "assets/posters/math-g7-term1-exams.jpg",
+              pdf: {
+                title: "ملف الامتحانات",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/math-g7-term1-exams.pdf"
+              },
+              images: []
             }
           ]
         },
