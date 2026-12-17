@@ -1010,6 +1010,84 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "english",
+          title: "إنجليزي",
+          subtitle: "اللغة الإنجليزية — الترم الأول",
+          icon: "book",
+          lessons: [
+            {
+              id: "english-g9-term1-unit1",
+              title: "الوحدة ١: الهوية الشخصية (Personal Identity)",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "مذاكرة كاملة من كتاب الوزارة: قراءة وكتابة وقواعد ومفردات الوحدة، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g9-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g9-term1-unit2",
+              title: "الوحدة ٢: التواصل مع العيلة والأصحاب (Communication)",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "التواصل مع العيلة والأصحاب: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g9-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g9-term1-unit3",
+              title: "الوحدة ٣: الذكاء الاصطناعي (Artificial Intelligence)",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "الذكاء الاصطناعي: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g9-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g9-term1-unit4",
+              title: "الوحدة ٤: وقت الشاشات (Screen Time)",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "وقت الشاشات: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g9-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g9-term1-revision",
+              title: "المراجعة النهائية على الوحدات ١–٤ (Final Revision)",
+              meta: "مراجعة وامتحان — 11 صفحة",
+              description: "القواعد الأربعة في صفحة، بنك كلمات الوحدات الأربع، وامتحان كامل بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/english-g9-term1-revision.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v33/english-g9-term1-revision.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     }
