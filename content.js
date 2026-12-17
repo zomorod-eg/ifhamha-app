@@ -174,6 +174,29 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "social",
+          title: "دراسات اجتماعية",
+          subtitle: "الدراسات الاجتماعية — الترم الأول",
+          icon: "🌍",
+          lessons: [
+            {
+              id: "social-g7-term1-unit1",
+              title: "الوحدة ١: الملامح الطبيعية وحضاراتها القديمة لإفريقيا",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description:
+                "الملامح الطبيعية وحضاراتها القديمة لإفريقيا — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-g7-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v27/social-g7-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
