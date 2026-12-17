@@ -68,6 +68,20 @@ const CONTENT = {
           icon: "flask",
           lessons: [
             {
+              id: "science-p6-term1-unit4",
+              title: "الفصل ٤: الدورة الدموية والإخراج",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "الدورة الدموية والإخراج — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
+              video: "",
+              poster: "assets/posters/science-p6-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الفصل",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
               id: "science-p6-term1-unit3",
               title: "الفصل ٣: الهضم",
               meta: "مذاكرة وامتحان — 11 صفحة",
