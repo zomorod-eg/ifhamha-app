@@ -161,6 +161,29 @@ const CONTENT = {
             }
           ]
         }
+,
+        {
+          id: "english",
+          title: "إنجليزي",
+          subtitle: "إنجليزي — الترم الأول",
+          icon: "book",
+          lessons: [
+            {
+              id: "english-p6-term1-unit1",
+              title: "الوحدة ١: أماكن مذهلة في مصر (Amazing places in Egypt)",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "أماكن مذهلة في مصر — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/english-p6-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/english-p6-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
+        }
       ]
     },
     {
