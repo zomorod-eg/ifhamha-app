@@ -309,6 +309,70 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "arabic",
+          title: "عربي",
+          subtitle: "اللغة العربية — الترم الأول",
+          icon: "pen",
+          lessons: [
+            {
+              id: "arabic-g7-term1-unit1",
+              title: "الوحدة ١: أنا مصري",
+              meta: "مذاكرة وامتحان — 13 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g7-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "arabic-g7-term1-unit2",
+              title: "الوحدة ٢: أصنع مستقبلي",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g7-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "arabic-g7-term1-unit3",
+              title: "الوحدة ٣: مواقف إنسانية",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g7-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "arabic-g7-term1-revision",
+              title: "مراجعة الترم الأول",
+              meta: "مذاكرة وامتحان — 10 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g7-term1-revision.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v36/arabic-g7-term1-revision.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
