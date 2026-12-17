@@ -193,7 +193,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit1.pdf"
               },
               images: []
             },
@@ -208,14 +208,14 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit2.pdf"
               },
               images: []
             },
             {
               id: "science-g8-term1-unit3",
               title: "الوحدة ٣: تدفق الطاقة في البناء الضوئي والتنفس الخلوي",
-              meta: "مذاكرة وامتحان — 13 صفحة",
+              meta: "مذاكرة وامتحان — 12 صفحة",
               description:
                 "البناء الضوئي والتنفس الخلوي وتدفق الطاقة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -223,7 +223,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit3.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit3.pdf"
               },
               images: []
             },
@@ -238,7 +238,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/science-g8-term1-unit4.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v13/science-g8-term1-unit4.pdf"
               },
               images: []
             }
