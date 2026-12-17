@@ -185,7 +185,7 @@ const CONTENT = {
             {
               id: "science-g8-term1-unit1",
               title: "الوحدة ١: المادة والطاقة",
-              meta: "مذاكرة وامتحان — 20 صفحة",
+              meta: "مذاكرة وامتحان — 19 صفحة",
               description:
                 "حالات المادة والطاقة وتحولاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -193,7 +193,22 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v8/science-g8-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g8-term1-unit2",
+              title: "الوحدة ٢: المادة والتفاعلات الكيميائية",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description:
+                "التفاعلات الكيميائية وأنواعها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g8-term1-unit2.pdf"
               },
               images: []
             }
@@ -240,6 +255,21 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v6/science-g9-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g9-term1-unit2",
+              title: "الوحدة ٢: الكهربية والمغناطيسية",
+              meta: "مذاكرة وامتحان — 22 صفحة",
+              description:
+                "التيار الكهربي والمغناطيسية وتطبيقاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v9/science-g9-term1-unit2.pdf"
               },
               images: []
             }
