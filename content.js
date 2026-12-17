@@ -373,6 +373,112 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "english",
+          title: "إنجليزي",
+          subtitle: "اللغة الإنجليزية — الترم الأول",
+          icon: "book",
+          lessons: [
+            {
+              id: "english-g7-term1-unit1",
+              title: "الوحدة ١: Life in a Digital World",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "عالم رقمي: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g7-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g7-term1-unit2",
+              title: "الوحدة ٢: Learning to Learn",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "اتعلم إزاي تتعلم: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g7-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g7-term1-unit3",
+              title: "الوحدة ٣: Role Models",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "قدوة حسنة: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g7-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g7-term1-unit4",
+              title: "الوحدة ٤: Smart Choices",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "اختيارات ذكية: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g7-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g7-term1-unit5",
+              title: "الوحدة ٥: Future Dreams",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "أحلام المستقبل: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g7-term1-unit5.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit5.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g7-term1-unit6",
+              title: "الوحدة ٦: Global Citizens",
+              meta: "مذاكرة كاملة — 10 صفحات",
+              description: "مواطنون عالميون: قراءة وكتابة وقواعد ومفردات، بنماذج إجابة كاملة.",
+              video: "",
+              poster: "assets/posters/english-g7-term1-unit6.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-unit6.pdf"
+              },
+              images: []
+            },
+            {
+              id: "english-g7-term1-revision",
+              title: "المراجعة النهائية على الوحدات ١–٦",
+              meta: "مذاكرة كاملة — 14 صفحات",
+              description: "الوحدات الستة في مراجعة واحدة: القواعد، بنك كلمات، وامتحان كامل بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/english-g7-term1-revision.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v38/english-g7-term1-revision.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
