@@ -591,6 +591,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g8-term1-unit4.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g8-term1-revision",
+              title: "مراجعة شاملة على الترم الأول",
+              meta: "مراجعة وامتحان — 13 صفحة",
+              description: "ملخص سريع للوحدات الأربع: أهم التعريفات والتواريخ والأرقام وجدول فروق وأخطاء بتتكرر، وبعدها امتحان شامل ٦٠ درجة على نمط الوزارة بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/social-g8-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v30/social-g8-term1-revision.pdf"
+              },
+              images: []
             }
           ]
         }
