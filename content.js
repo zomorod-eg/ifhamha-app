@@ -542,6 +542,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v20/social-g9-term1-unit1.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g9-term1-unit2",
+              title: "الوحدة ٢: محمد علي وخلفاؤه",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description: "محمد علي وخلفاؤه — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-g9-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v24/social-g9-term1-unit2.pdf"
+              },
+              images: []
             }
           ]
         }
