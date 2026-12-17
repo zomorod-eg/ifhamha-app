@@ -307,7 +307,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الـ100 سؤال",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v2/science-100-mcq-g9-term1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-100-mcq-g9-term1.pdf"
               },
               images: []
             },
@@ -322,7 +322,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit1.pdf"
               },
               images: []
             },
@@ -337,7 +337,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g9-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/science-g9-term1-unit2.pdf"
               },
               images: []
             }
@@ -360,7 +360,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v5/math-g9-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit1.pdf"
               },
               images: []
             },
@@ -375,7 +375,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g9-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit2.pdf"
               },
               images: []
             }
