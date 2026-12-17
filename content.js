@@ -96,6 +96,20 @@ const CONTENT = {
           icon: "flask",
           lessons: [
             {
+              id: "science-p6-term1-unit8",
+              title: "الفصل ٨: السلاسل الغذائية في مصر",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "السلاسل الغذائية في مصر — مذاكرة كاملة وامتحان على الفصل بالإجابات.",
+              video: "",
+              poster: "assets/posters/science-p6-term1-unit8.jpg",
+              pdf: {
+                title: "ملف الفصل",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/science-p6-term1-unit8.pdf"
+              },
+              images: []
+            },
+            {
               id: "science-p6-term1-unit7",
               title: "الفصل ٧: السلسلة الغذائية",
               meta: "مذاكرة وامتحان — 10 صفحة",
