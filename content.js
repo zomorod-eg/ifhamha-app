@@ -32,6 +32,20 @@ const CONTENT = {
           icon: "➗",
           lessons: [
             {
+              id: "math-p6-term1-unit4",
+              title: "الوحدة الرابعة: المعادلات والمتباينات",
+              meta: "مذاكرة وامتحان — 10 صفحة",
+              description: "المعادلات والمتباينات — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-p6-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
               id: "math-p6-term1-unit3",
               title: "الوحدة الثالثة: المقادير الجبرية",
               meta: "مذاكرة وامتحان — 14 صفحة",
