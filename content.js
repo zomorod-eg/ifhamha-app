@@ -174,6 +174,20 @@ const CONTENT = {
           icon: "🌍",
           lessons: [
             {
+              id: "social-p6-term1-revision",
+              title: "المراجعة النهائية والامتحان الشامل",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description: "مراجعة نهائية شاملة على الترم الأول — امتحان ٧٨ سؤال منقول من المراجعة العامة في آخر كتاب الوزارة، بالإجابات.",
+              video: "",
+              poster: "assets/posters/social-p6-term1-revision.jpg",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/social-p6-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
               id: "social-p6-term1-unit3",
               title: "الوحدة الثالثة: وطننا العربي والتنمية الاقتصادية",
               meta: "مذاكرة وامتحان — 12 صفحة",
