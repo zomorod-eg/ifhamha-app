@@ -36,7 +36,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 15 صفحة",
               description: "تركيب الذرة، الجدول الدوري، المادة وخواصها، والروابط الكيميائية — مذاكرة مركزة وامتحان شامل.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g7-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -50,7 +50,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 16 صفحة",
               description: "القوى الكهربية والمغناطيسية والجاذبية — مذاكرة مركزة وامتحان شامل.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g7-term1-unit2.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -64,7 +64,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 18 صفحة",
               description: "الخلايا والحياة وعمليات الكائنات الحية — مذاكرة مركزة وامتحان شامل.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g7-term1-unit3.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -78,7 +78,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 14 صفحة",
               description: "الأرض والنظام الشمسي والقمر والمد والجزر — مذاكرة مركزة وامتحان شامل.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g7-term1-unit4.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -122,7 +122,7 @@ const CONTENT = {
               description:
                 "النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/math-g7-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -137,7 +137,7 @@ const CONTENT = {
               description:
                 "التعبيرات والحدود الجبرية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/math-g7-term1-unit2.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -168,7 +168,7 @@ const CONTENT = {
               description:
                 "ورقة مراجعة إنجليزي لتانية إعدادي: 8 أسئلة اختيار من متعدد وتصحيح الخطأ، بالإجابات والشرح. اضغط على الصورة تكبّرها وتقراها.",
               video: "",
-              poster: "",
+              poster: "assets/posters/english-g8-term1-8q.jpg",
               pdf: null,
               images: [
                 { src: "https://i.ibb.co/j9vZbYQW/image-29048a30.jpg", alt: "ورقة منهج اللغة الإنجليزية — 8 أسئلة صعبة مع الإجابات" }
@@ -189,7 +189,7 @@ const CONTENT = {
               description:
                 "حالات المادة والطاقة وتحولاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g8-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -204,7 +204,7 @@ const CONTENT = {
               description:
                 "التفاعلات الكيميائية وأنواعها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g8-term1-unit2.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -219,7 +219,7 @@ const CONTENT = {
               description:
                 "البناء الضوئي والتنفس الخلوي وتدفق الطاقة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g8-term1-unit3.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -234,7 +234,7 @@ const CONTENT = {
               description:
                 "تغير سطح الأرض والعمليات الجيولوجية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g8-term1-unit4.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -257,7 +257,7 @@ const CONTENT = {
               description:
                 "الأعداد الحقيقية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/math-g8-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -272,7 +272,7 @@ const CONTENT = {
               description:
                 "التحليل بإخراج العامل المشترك الأكبر وتحليل المقدار الثلاثي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/math-g8-term1-unit2.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -303,7 +303,7 @@ const CONTENT = {
               description:
                 "100 سؤال اختيار من متعدد على منهج العلوم لتالتة إعدادي، الترم الأول، وكل سؤال له أربع اختيارات وإجابة واحدة صح. مفتاح الإجابات في آخر الملف.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-100-mcq-g9-term1.jpg",
               pdf: {
                 title: "ملف الـ100 سؤال",
                 label: "تحميل الملف (PDF)",
@@ -318,7 +318,7 @@ const CONTENT = {
               description:
                 "أنواع التفاعلات الكيميائية وآثارها البيئية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g9-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -333,7 +333,7 @@ const CONTENT = {
               description:
                 "التيار الكهربي والمغناطيسية وتطبيقاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g9-term1-unit2.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -348,7 +348,7 @@ const CONTENT = {
               description:
                 "الوراثة وتنوع الصفات في الكائنات — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g9-term1-unit3.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -363,7 +363,7 @@ const CONTENT = {
               description:
                 "السجل الحفري وتاريخ كوكب الأرض — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g9-term1-unit4.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -377,11 +377,25 @@ const CONTENT = {
               meta: "مراجعة وامتحانات — 13 صفحة",
               description: "خلاصة الوحدات الأربع وجداول الفروق وامتحانين شاملين (60 درجة) بنماذج الإجابة.",
               video: "",
-              poster: "",
+              poster: "assets/posters/science-g9-term1-revision.jpg",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v19/science-g9-term1-revision.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g9-term1-exams",
+              title: "امتحانات شاملة على نمط الوزارة",
+              meta: "امتحانات — 18 صفحة",
+              description: "امتحانات شاملة على نمط الوزارة على منهج الترم كله بنماذج الإجابة.",
+              video: "",
+              poster: "assets/posters/science-g9-term1-exams.jpg",
+              pdf: {
+                title: "ملف الامتحانات",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/science-g9-term1-exams.pdf"
               },
               images: []
             }
@@ -400,7 +414,7 @@ const CONTENT = {
               description:
                 "القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/math-g9-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -415,7 +429,7 @@ const CONTENT = {
               description:
                 "الدالة التربيعية ورأس المنحنى والكسور الجبرية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/math-g9-term1-unit2.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -429,11 +443,25 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 17 صفحة",
               description: "الهندسة — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/math-g9-term1-unit3.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v20/math-g9-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g9-term1-unit4",
+              title: "الوحدة ٤: الإحصاء",
+              meta: "مذاكرة وامتحان — 9 صفحة",
+              description: "الإحصاء — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-g9-term1-unit4.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v21/math-g9-term1-unit4.pdf"
               },
               images: []
             }
@@ -451,7 +479,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 15 صفحة",
               description: "قارات العالم الجديد والكشوف الجغرافية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "",
+              poster: "assets/posters/social-g9-term1-unit1.jpg",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
