@@ -32,6 +32,20 @@ const CONTENT = {
           icon: "➗",
           lessons: [
             {
+              id: "math-p6-term1-unit5",
+              title: "الوحدة الخامسة: المتغيرات التابعة والمستقلة",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "المتغيرات التابعة والمستقلة — مذاكرة كاملة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/math-p6-term1-unit5.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit5.pdf"
+              },
+              images: []
+            },
+            {
               id: "math-p6-term1-unit4",
               title: "الوحدة الرابعة: المعادلات والمتباينات",
               meta: "مذاكرة وامتحان — 10 صفحة",
