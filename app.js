@@ -9,6 +9,31 @@
 
   var grades = CONTENT.grades;
 
+  /* ترتيب ثابت: الصف، وبعده المادة، وبعده رقم الوحدة — مش بترتيب الإضافة */
+  var LEVEL_ORDER = ["أولى إعدادي", "تانية إعدادي", "ثالثة إعدادي", "أولى ثانوي", "تانية ثانوي", "ثالثة ثانوي"];
+  var SUBJECT_ORDER = ["علوم", "رياضيات", "عربي", "دراسات", "إنجليزي"];
+
+  function rankOf(list, value) {
+    var i = list.indexOf(value);
+    return i === -1 ? 99 : i;
+  }
+
+  function unitNo(item) {
+    var text = String((item && item.title) || "") + " " + String((item && item.id) || "");
+    var m = text.match(/الوحدة\s*([٠-٩0-9]+)/) || text.match(/unit([0-9]+)/);
+    if (!m) return 99;
+    var ar = "٠١٢٣٤٥٦٧٨٩";
+    return parseInt(String(m[1]).replace(/[٠-٩]/g, function (c) { return String(ar.indexOf(c)); }), 10) || 99;
+  }
+
+  grades.sort(function (a, b) { return rankOf(LEVEL_ORDER, a.title) - rankOf(LEVEL_ORDER, b.title); });
+  grades.forEach(function (g) {
+    g.subjects.sort(function (a, b) { return rankOf(SUBJECT_ORDER, a.title) - rankOf(SUBJECT_ORDER, b.title); });
+    g.subjects.forEach(function (s) {
+      s.lessons.sort(function (a, b) { return unitNo(a) - unitNo(b); });
+    });
+  });
+
   /* ---------- helpers ---------- */
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
