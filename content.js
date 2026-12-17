@@ -37,7 +37,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 11 صفحة",
               description: "مراجعة نهائية على الوحدات ١–٧ + امتحان شامل بنموذج إجابة.",
               video: "",
-              poster: "assets/posters/math-p6-term1-revision.jpg",
+              poster: "assets/posters/math-p6-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -157,7 +157,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 15 صفحة",
               description: "مراجعة شاملة على الفصول العشرة + امتحان شامل بنموذج إجابة.",
               video: "",
-              poster: "assets/posters/science-p6-term1-revision.jpg",
+              poster: "assets/posters/science-p6-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -319,7 +319,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 12 صفحة",
               description: "مراجعة نهائية شاملة على الترم الأول — امتحان ٧٨ سؤال منقول من المراجعة العامة في آخر كتاب الوزارة، بالإجابات.",
               video: "",
-              poster: "assets/posters/social-p6-term1-revision.jpg",
+              poster: "assets/posters/social-p6-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -384,7 +384,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 15 صفحة",
               description: "مراجعة نهائية على الوحدات ١–٦ + امتحان شامل بنموذج إجابة.",
               video: "",
-              poster: "assets/posters/english-p6-term1-revision.jpg",
+              poster: "assets/posters/english-p6-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -491,7 +491,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 9 صفحة",
               description: "ملخصات ٩ نصوص و٣ قصائد والقصة والمسرحية والقواعد المجمّعة + امتحان شامل ٣٥ سؤال بالإجابات.",
               video: "",
-              poster: "assets/posters/arabic-p6-term1-revision.jpg",
+              poster: "assets/posters/arabic-p6-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -641,7 +641,7 @@ const CONTENT = {
               meta: "مراجعة — 8 صفحات",
               description: "مراجعة نهائية على الترم الأول — خلاصة الوحدات وجداول الفروق والمقارنات.",
               video: "",
-              poster: "assets/posters/science-g7-term1-revision.jpg",
+              poster: "assets/posters/science-g7-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -735,7 +735,7 @@ const CONTENT = {
               meta: "مراجعة وامتحانات — 11 صفحة",
               description: "مراجعة نهائية على الترم الأول: جداول القوانين والفروق وامتحانين شاملين بنماذج الإجابة.",
               video: "",
-              poster: "assets/posters/math-g7-term1-revision.jpg",
+              poster: "assets/posters/math-g7-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -828,7 +828,7 @@ const CONTENT = {
               meta: "مراجعة وامتحان — 11 صفحة",
               description: "مراجعة الترم الأول كله في الدراسات: أهم التعريفات وتواريخ لازم تحفظها وجداول الوحدات الأربع، وبعدها امتحان شامل ٦٠ درجة بنموذج الإجابة.",
               video: "",
-              poster: "assets/posters/social-g7-term1-revision.jpg",
+              poster: "assets/posters/social-g7-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -892,7 +892,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 10 صفحات",
               description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "assets/posters/arabic-g7-term1-revision.jpg",
+              poster: "assets/posters/arabic-g7-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -1195,7 +1195,7 @@ const CONTENT = {
               meta: "مراجعة — 10 صفحات",
               description: "خلاصة وحدات الترم الأربع في العلوم مع جداول الفروق — مراجعة نهائية على الترم الأول.",
               video: "",
-              poster: "assets/posters/science-g8-term1-revision.jpg",
+              poster: "assets/posters/science-g8-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -1290,7 +1290,7 @@ const CONTENT = {
               meta: "مراجعة — 8 صفحات",
               description: "مراجعة نهائية على الترم الأول — كل وحدة في صفحتين مع أمثلة محلولة سريعة.",
               video: "",
-              poster: "assets/posters/math-g8-term1-revision.jpg",
+              poster: "assets/posters/math-g8-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -1382,7 +1382,7 @@ const CONTENT = {
               meta: "مراجعة وامتحان — 13 صفحة",
               description: "ملخص سريع للوحدات الأربع: أهم التعريفات والتواريخ والأرقام وجدول فروق وأخطاء بتتكرر، وبعدها امتحان شامل ٦٠ درجة على نمط الوزارة بنموذج الإجابة.",
               video: "",
-              poster: "assets/posters/social-g8-term1-revision.jpg",
+              poster: "assets/posters/social-g8-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -1488,7 +1488,7 @@ const CONTENT = {
               meta: "مذاكرة وامتحان — 11 صفحة",
               description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
               video: "",
-              poster: "assets/posters/arabic-g8-term1-revision.jpg",
+              poster: "assets/posters/arabic-g8-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -1594,7 +1594,7 @@ const CONTENT = {
               meta: "مراجعة وامتحانات — 13 صفحة",
               description: "خلاصة الوحدات الأربع وجداول الفروق وامتحانين شاملين (60 درجة) بنماذج الإجابة.",
               video: "",
-              poster: "assets/posters/science-g9-term1-revision.jpg",
+              poster: "assets/posters/science-g9-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -1688,7 +1688,7 @@ const CONTENT = {
               meta: "مراجعة وامتحانات — 11 صفحة",
               description: "خلاصة وحدات الترم الأربع في الرياضيات مع امتحانات شاملة بنماذج الإجابة.",
               video: "",
-              poster: "assets/posters/math-g9-term1-revision.jpg",
+              poster: "assets/posters/math-g9-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -1808,7 +1808,7 @@ const CONTENT = {
               meta: "مراجعة وامتحانات — 16 صفحة",
               description: "الوحدات الأربع كلها: التعريفات والأرقام والتواريخ والفروق وأهم نقاط الامتحان، وبعدها ٣ امتحانات شاملة بنماذج الإجابة.",
               video: "",
-              poster: "assets/posters/social-g9-term1-revision.jpg",
+              poster: "assets/posters/social-g9-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
@@ -1956,7 +1956,7 @@ const CONTENT = {
               meta: "مراجعة وامتحان — 15 صفحة",
               description: "الوحدات الستة في مراجعة واحدة: القواعد كلها، بنك كلمات، وامتحان كامل بنموذج الإجابة.",
               video: "",
-              poster: "assets/posters/english-g9-term1-revision.jpg",
+              poster: "assets/posters/english-g9-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
@@ -2020,7 +2020,7 @@ const CONTENT = {
               meta: "مراجعة وامتحان — 13 صفحة",
               description: "ملخصات الوحدات ١–٣ والمشتقات الستة والإملاء، وبعدها امتحان تجريبي بمفتاح الإجابة.",
               video: "",
-              poster: "assets/posters/arabic-g9-term1-revision.jpg",
+              poster: "assets/posters/arabic-g9-term1-revision.jpg?v=2",
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
