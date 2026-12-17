@@ -175,6 +175,29 @@ const CONTENT = {
               ]
             }
           ]
+        },
+        {
+          id: "science",
+          title: "علوم",
+          subtitle: "العلوم — الترم الأول",
+          icon: "flask",
+          lessons: [
+            {
+              id: "science-g8-term1-unit1",
+              title: "الوحدة ١: المادة والطاقة",
+              meta: "مذاكرة وامتحان — 20 صفحة",
+              description:
+                "حالات المادة والطاقة وتحولاتها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v8/science-g8-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
