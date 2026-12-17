@@ -108,6 +108,29 @@ const CONTENT = {
               ]
             }
           ]
+        },
+        {
+          id: "math",
+          title: "رياضيات",
+          subtitle: "الرياضيات — الترم الأول",
+          icon: "➗",
+          lessons: [
+            {
+              id: "math-g7-term1-unit1",
+              title: "الوحدة ١: الأعداد والعمليات عليها — التناسب",
+              meta: "مذاكرة وامتحان — 21 صفحة",
+              description:
+                "النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v4/math-g7-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
@@ -164,6 +187,29 @@ const CONTENT = {
                 title: "ملف الـ100 سؤال",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v2/science-100-mcq-g9-term1.pdf"
+              },
+              images: []
+            }
+          ]
+        },
+        {
+          id: "math",
+          title: "رياضيات",
+          subtitle: "الرياضيات — الترم الأول",
+          icon: "➗",
+          lessons: [
+            {
+              id: "math-g9-term1-unit1",
+              title: "الوحدة ١: الأعداد والعمليات عليها — القوى",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description:
+                "القوى والأسس وقوة القوة والأس السالب — مذاكرة مركزة وامتحان الوحدة (31 سؤال) بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v4/math-g9-term1-unit1.pdf"
               },
               images: []
             }
