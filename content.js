@@ -226,6 +226,21 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/science-g8-term1-unit3.pdf"
               },
               images: []
+            },
+            {
+              id: "science-g8-term1-unit4",
+              title: "الوحدة ٤: العمليات الجيولوجية",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description:
+                "تغير سطح الأرض والعمليات الجيولوجية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/science-g8-term1-unit4.pdf"
+              },
+              images: []
             }
           ]
         },
@@ -247,6 +262,21 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v10/math-g8-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g8-term1-unit2",
+              title: "الوحدة ٢: الجبر — التحليل",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description:
+                "التحليل بإخراج العامل المشترك الأكبر وتحليل المقدار الثلاثي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g8-term1-unit2.pdf"
               },
               images: []
             }
@@ -331,6 +361,21 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v5/math-g9-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "math-g9-term1-unit2",
+              title: "الوحدة ٢: الدالة التربيعية",
+              meta: "مذاكرة وامتحان — 24 صفحة",
+              description:
+                "الدالة التربيعية ورأس المنحنى واتجاه الفتح — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v11/math-g9-term1-unit2.pdf"
               },
               images: []
             }
