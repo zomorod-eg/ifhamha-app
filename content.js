@@ -521,6 +521,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v28/social-g8-term1-unit1.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g8-term1-unit2",
+              title: "الوحدة ٢: الحضارات القديمة في قارة آسيا وعلاقتها بمصر",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description: "الحضارات القديمة في قارة آسيا وعلاقتها بمصر — مذاكرة مركزة وامتحان ٣٠ درجة بنموذج الإجابة.",
+              video: "",
+              poster: "assets/posters/social-g8-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v29/social-g8-term1-unit2.pdf"
+              },
+              images: []
             }
           ]
         }
