@@ -938,6 +938,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v31/social-g9-term1-revision.pdf"
               },
               images: []
+            },
+            {
+              id: "social-g9-term1-exams-1",
+              title: "امتحان شامل ١",
+              meta: "امتحان شامل — 6 صفحات",
+              description: "امتحان شامل على الترم كله — 60 درجة، 3 صفحات امتحان و3 صفحات نموذج إجابة.",
+              video: "",
+              poster: "assets/posters/social-g9-term1-exams-1.jpg",
+              pdf: {
+                title: "ملف الامتحان",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v32/social-g9-term1-exams-1.pdf"
+              },
+              images: []
             }
           ]
         }
