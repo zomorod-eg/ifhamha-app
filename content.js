@@ -44,7 +44,7 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit1.pdf"
               },
               images: []
-            }
+            },
             {
               id: "math-p6-term1-unit2",
               title: "الوحدة الثانية: الأعداد النسبية",
