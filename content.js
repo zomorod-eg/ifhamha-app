@@ -1200,6 +1200,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit1.pdf"
               },
               images: []
+            },
+            {
+              id: "arabic-g9-term1-unit2",
+              title: "الوحدة ٢: نحو تفكير سليم",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g9-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit2.pdf"
+              },
+              images: []
             }
           ]
         }
