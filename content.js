@@ -355,6 +355,21 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit3.pdf"
               },
               images: []
+            },
+            {
+              id: "science-g9-term1-unit4",
+              title: "الوحدة ٤: تاريخ كوكب الأرض",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description:
+                "السجل الحفري وتاريخ كوكب الأرض — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v16/science-g9-term1-unit4.pdf"
+              },
+              images: []
             }
           ]
         },
