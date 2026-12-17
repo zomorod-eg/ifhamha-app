@@ -649,6 +649,70 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "arabic",
+          title: "عربي",
+          subtitle: "اللغة العربية — الترم الأول",
+          icon: "pen",
+          lessons: [
+            {
+              id: "arabic-g8-term1-unit1",
+              title: "الوحدة ١: انتمائي قوّتي",
+              meta: "مذاكرة وامتحان — 14 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g8-term1-unit1.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v35/arabic-g8-term1-unit1.pdf"
+              },
+              images: []
+            },
+            {
+              id: "arabic-g8-term1-unit2",
+              title: "الوحدة ٢: بيئتي مسؤوليتي",
+              meta: "مذاكرة وامتحان — 12 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g8-term1-unit2.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v35/arabic-g8-term1-unit2.pdf"
+              },
+              images: []
+            },
+            {
+              id: "arabic-g8-term1-unit3",
+              title: "الوحدة ٣: علم وقيم",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g8-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v35/arabic-g8-term1-unit3.pdf"
+              },
+              images: []
+            },
+            {
+              id: "arabic-g8-term1-revision",
+              title: "مراجعة الترم الأول",
+              meta: "مذاكرة وامتحان — 11 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g8-term1-revision.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v35/arabic-g8-term1-revision.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
