@@ -1214,6 +1214,20 @@ const CONTENT = {
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit2.pdf"
               },
               images: []
+            },
+            {
+              id: "arabic-g9-term1-unit3",
+              title: "الوحدة ٣: أنا والمستقبل",
+              meta: "مذاكرة وامتحان — 16 صفحة",
+              description: "مذاكرة كاملة من كتاب الوزارة — قواعد ونصوص وقراءة، وامتحان على الوحدة بالإجابات.",
+              video: "",
+              poster: "assets/posters/arabic-g9-term1-unit3.jpg",
+              pdf: {
+                title: "ملف الوحدة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v34/arabic-g9-term1-unit3.pdf"
+              },
+              images: []
             }
           ]
         }
