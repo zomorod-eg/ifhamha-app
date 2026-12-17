@@ -33,42 +33,42 @@ const CONTENT = {
             {
               id: "science-g7-term1-unit1",
               title: "الوحدة ١: المادة",
-              meta: "مذاكرة وامتحان — 14 صفحة",
+              meta: "مذاكرة وامتحان — 15 صفحة",
               description: "تركيب الذرة، الجدول الدوري، المادة وخواصها، والروابط الكيميائية — مذاكرة مركزة وامتحان شامل.",
               video: "",
               poster: "",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit1.pdf"
               },
               images: []
             },
             {
               id: "science-g7-term1-unit2",
               title: "الوحدة ٢: مجالات القوى",
-              meta: "مذاكرة وامتحان — 15 صفحة",
+              meta: "مذاكرة وامتحان — 16 صفحة",
               description: "القوى الكهربية والمغناطيسية والجاذبية — مذاكرة مركزة وامتحان شامل.",
               video: "",
               poster: "",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit2.pdf"
               },
               images: []
             },
             {
               id: "science-g7-term1-unit3",
               title: "الوحدة ٣: الكائنات الحية — تركيبها وعملياتها",
-              meta: "مذاكرة وامتحان — 17 صفحة",
+              meta: "مذاكرة وامتحان — 18 صفحة",
               description: "الخلايا والحياة وعمليات الكائنات الحية — مذاكرة مركزة وامتحان شامل.",
               video: "",
               poster: "",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit3.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit3.pdf"
               },
               images: []
             },
@@ -82,7 +82,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v3/science-g7-term1-unit4.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/science-g7-term1-unit4.pdf"
               },
               images: []
             },
@@ -118,7 +118,7 @@ const CONTENT = {
             {
               id: "math-g7-term1-unit1",
               title: "الوحدة ١: الأعداد والعمليات عليها — التناسب",
-              meta: "مذاكرة وامتحان — 21 صفحة",
+              meta: "مذاكرة وامتحان — 22 صفحة",
               description:
                 "النسبة والتناسب ومقياس الرسم والضرب التبادلي — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -126,14 +126,14 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v4/math-g7-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit1.pdf"
               },
               images: []
             },
             {
               id: "math-g7-term1-unit2",
               title: "الوحدة ٢: الجبر — التعبيرات والحدود الجبرية",
-              meta: "مذاكرة وامتحان — 18 صفحة",
+              meta: "مذاكرة وامتحان — 19 صفحة",
               description:
                 "التعبيرات والحدود الجبرية والعمليات عليها — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
@@ -141,7 +141,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v7/math-g7-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v18/math-g7-term1-unit2.pdf"
               },
               images: []
             }
@@ -322,7 +322,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v19/science-g9-term1-unit1.pdf"
               },
               images: []
             },
@@ -337,7 +337,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/science-g9-term1-unit2.pdf"
               },
               images: []
             },
@@ -352,7 +352,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v15/science-g9-term1-unit3.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/science-g9-term1-unit3.pdf"
               },
               images: []
             },
@@ -367,7 +367,21 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v16/science-g9-term1-unit4.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/science-g9-term1-unit4.pdf"
+              },
+              images: []
+            },
+            {
+              id: "science-g9-term1-revision",
+              title: "مراجعة نهائية وامتحانات شاملة",
+              meta: "مراجعة وامتحانات — 13 صفحة",
+              description: "خلاصة الوحدات الأربع وجداول الفروق وامتحانين شاملين (60 درجة) بنماذج الإجابة.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v19/science-g9-term1-revision.pdf"
               },
               images: []
             }
@@ -381,31 +395,31 @@ const CONTENT = {
           lessons: [
             {
               id: "math-g9-term1-unit1",
-              title: "الوحدة ١: الأعداد والعمليات عليها — القوى",
-              meta: "مذاكرة وامتحان — 12 صفحة",
+              title: "الوحدة ١: القوى والمعادلات الأسية",
+              meta: "مذاكرة وامتحان — 10 صفحة",
               description:
-                "القوى والأسس وقوة القوة والأس السالب — مذاكرة مركزة وامتحان الوحدة (31 سؤال) بالإجابات.",
+                "القوى والأسس وقوة القوة والأس السالب والمعادلات الأسية — مذاكرة مركزة وامتحان الوحدة بالإجابات.",
               video: "",
               poster: "",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/math-g9-term1-unit1.pdf"
               },
               images: []
             },
             {
               id: "math-g9-term1-unit2",
-              title: "الوحدة ٢: الدالة التربيعية",
-              meta: "مذاكرة وامتحان — 24 صفحة",
+              title: "الوحدة ٢: الدالة التربيعية والكسور الجبرية",
+              meta: "مذاكرة وامتحان — 20 صفحة",
               description:
-                "الدالة التربيعية ورأس المنحنى واتجاه الفتح — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
+                "الدالة التربيعية ورأس المنحنى والكسور الجبرية — مذاكرة مركزة وامتحان على الوحدة بالإجابات.",
               video: "",
               poster: "",
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v12/math-g9-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v17/math-g9-term1-unit2.pdf"
               },
               images: []
             }
