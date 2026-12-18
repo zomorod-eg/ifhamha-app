@@ -573,6 +573,28 @@ const CONTENT = {
               images: []
             }
           ]
+        },
+        {
+          id: "arabic",
+          title: "عربي",
+          subtitle: "اللغة العربية — الترم الأول",
+          icon: "pen",
+          lessons: [
+            {
+              id: "arabic-g4-term1-models",
+              title: "النماذج الاسترشادية",
+              meta: "10 نماذج + الإجابة — 38 صفحة",
+              description: "عربي رابعة ابتدائي — الترم الأول: عشرة نماذج امتحانات، ملحق نصوص الاستماع، ونموذج الإجابة.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف النماذج",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v72/arabic-g4-term1-models.pdf"
+              },
+              images: []
+            }
+          ]
         }
       ]
     },
