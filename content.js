@@ -756,7 +756,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-unit4.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v69/math-g7-term1-unit4.pdf"
               },
               images: []
             },
@@ -770,7 +770,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-g7-term1-revision.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v70/math-g7-term1-revision.pdf"
               },
               images: []
             },
