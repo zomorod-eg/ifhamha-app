@@ -41,7 +41,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف المراجعة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-revision.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v67/math-p6-term1-revision.pdf"
               },
               images: []
             },
@@ -55,7 +55,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit7.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v62/math-p6-term1-unit7.pdf"
               },
               images: []
             },
@@ -69,7 +69,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit6.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v61/math-p6-term1-unit6.pdf"
               },
               images: []
             },
@@ -83,7 +83,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit5.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v66/math-p6-term1-unit5.pdf"
               },
               images: []
             },
@@ -97,7 +97,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit4.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v64/math-p6-term1-unit4.pdf"
               },
               images: []
             },
@@ -111,7 +111,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/math-p6-term1-unit3.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v60/math-p6-term1-unit3.pdf"
               },
               images: []
             },
@@ -125,7 +125,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit1.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v63/math-p6-term1-unit1.pdf"
               },
               images: []
             },
@@ -139,7 +139,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v42/math-p6-term1-unit2.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v65/math-p6-term1-unit2.pdf"
               },
               images: []
             }
@@ -538,6 +538,37 @@ const CONTENT = {
                 title: "ملف الوحدة",
                 label: "تحميل الملف (PDF)",
                 url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v39/arabic-p6-term1-unit1.pdf"
+              },
+              images: []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "p4",
+      stage: "ابتدائي",
+      title: "رابعة ابتدائي",
+      subtitle: "الصف الرابع الابتدائي",
+      icon: "cap",
+      subjects: [
+        {
+          id: "math",
+          title: "رياضيات",
+          subtitle: "الرياضيات — الترم الأول",
+          icon: "➗",
+          lessons: [
+            {
+              id: "math-g4-term1-dec-revision",
+              title: "مراجعة ديسمبر والمراجعة النهائية",
+              meta: "مراجعة وامتحانات — 60 صفحة",
+              description: "مراجعة رياضيات رابعة ابتدائي — الترم الأول: المراجعة العامة، التقييمات الأسبوعية لشهر ديسمبر، الامتحانات العامة، والإجابات النموذجية.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف المراجعة",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v68/math-g4-term1-dec-revision.pdf"
               },
               images: []
             }
