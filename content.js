@@ -626,6 +626,20 @@ const CONTENT = {
               images: []
             },
             {
+              id: "science-g7-ar-term1-practical",
+              title: "العملي — العلوم (عام/دمج)",
+              meta: "العملي — 3 صفحات",
+              description: "التجارب العملية علوم لأولى إعدادي — نسخة عام/دمج: هوفمان، القضيب الإبونيت، الإلكتروسكوب، الكائنات وحيدة الخلية، وتمرين توصيل بالأسماء. الصفحات زي ما هي من المدرسة.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف العملي (عام/دمج)",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v74/science-g7-ar-term1-practical.pdf"
+              },
+              images: []
+            },
+            {
               id: "science-g7-term1-unit1",
               title: "الوحدة ١: تركيب الذرة",
               meta: "مذاكرة وامتحان — 15 صفحة",
