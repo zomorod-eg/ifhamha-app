@@ -612,6 +612,20 @@ const CONTENT = {
           icon: "flask",
           lessons: [
             {
+              id: "science-g7-lang-term1-practical",
+              title: "العملي — Science Practical (لغات)",
+              meta: "العملي — 5 صفحات",
+              description: "التجارب العملية علوم لأولى إعدادي — قسم اللغات (Languages Section): هوفمان، القضيب الإبونيت، الإلكتروسكوب، كائنات وحيدة الخلية، وتمرين توصيل. الصفحات زي ما هي من المدرسة.",
+              video: "",
+              poster: "",
+              pdf: {
+                title: "ملف العملي (لغات)",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/science-g7-lang-term1-practical.pdf"
+              },
+              images: []
+            },
+            {
               id: "science-g7-term1-unit1",
               title: "الوحدة ١: تركيب الذرة",
               meta: "مذاكرة وامتحان — 15 صفحة",
