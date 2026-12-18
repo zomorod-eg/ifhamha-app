@@ -621,7 +621,7 @@ const CONTENT = {
               pdf: {
                 title: "ملف العملي (لغات)",
                 label: "تحميل الملف (PDF)",
-                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v41/science-g7-lang-term1-practical.pdf"
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v73/science-g7-lang-term1-practical.pdf"
               },
               images: []
             },
