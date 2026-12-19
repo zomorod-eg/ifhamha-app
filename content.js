@@ -569,6 +569,38 @@ const CONTENT = {
         }]
     },
     {
+      id: "p5",
+      stage: "ابتدائي",
+      title: "خمسة ابتدائي",
+      subtitle: "الصف الخامس الابتدائي",
+      icon: "cap",
+      subjects: [
+        {
+          id: "din",
+          title: "تربية دينية",
+          subtitle: "التربية الدينية الإسلامية — الترم الأول",
+          icon: "🕌",
+          lessons: [
+            {
+              id: "din-p5-term1-models",
+              title: "نماذج استرشادية — تربية دينية إسلامية",
+              meta: "١٠ نماذج — 23 صفحة",
+              description: "عشرة نماذج استرشادية للصف الخامس الابتدائي — الترم الأول، الأسئلة في الأول والإجابات النموذجية في الآخر بنفس الترقيم.",
+              video: "",
+              embed: "https://youtu.be/G8jGUeKjhws",
+              poster: "assets/posters/din-p5-term1-models.jpg",
+              pdf: {
+                title: "ملف النماذج",
+                label: "تحميل الملف (PDF)",
+                url: "https://github.com/zomorod-eg/ifhamha-sah/releases/download/files-v76/namazeg-tarbiya-diniya-p5-term1.pdf"
+              },
+              images: []
+            }
+          ]
+        }
+      ]
+    },
+    {
       id: "p4",
       stage: "ابتدائي",
       title: "رابعة ابتدائي",
